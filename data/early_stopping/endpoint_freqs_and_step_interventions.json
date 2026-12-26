@@ -1,0 +1,718 @@
+{
+  "endpoint_freqs": [
+    {
+      "rid": "rdb19_45_idx5515",
+      "side": "B",
+      "tag": "k8_conf",
+      "k": 8,
+      "ok": true,
+      "wall_s": 450.68,
+      "n_imag": 0,
+      "lowest_5_cm1": [
+        30.13,
+        49.33,
+        69.01,
+        77.99,
+        109.34
+      ]
+    },
+    {
+      "rid": "rdb19_45_idx5515",
+      "side": "B",
+      "tag": "m_ref",
+      "k": null,
+      "ok": true,
+      "wall_s": 476.68,
+      "n_imag": 1,
+      "lowest_5_cm1": [
+        -13.42,
+        42.54,
+        67.82,
+        75.41,
+        99.17
+      ]
+    },
+    {
+      "rid": "rxnqm_01_RXN_0000015041",
+      "side": "F",
+      "tag": "k10_conf",
+      "k": 10,
+      "ok": true,
+      "wall_s": 26.91,
+      "n_imag": 1,
+      "lowest_5_cm1": [
+        -26.14,
+        103.8,
+        107.76,
+        214.04,
+        238.03
+      ]
+    },
+    {
+      "rid": "rxnqm_01_RXN_0000015041",
+      "side": "F",
+      "tag": "k15_conn",
+      "k": 15,
+      "ok": true,
+      "wall_s": 21.15,
+      "n_imag": 0,
+      "lowest_5_cm1": [
+        122.36,
+        169.39,
+        189.22,
+        241.68,
+        271.3
+      ]
+    },
+    {
+      "rid": "rxnqm_01_RXN_0000015041",
+      "side": "F",
+      "tag": "m_ref",
+      "k": null,
+      "ok": true,
+      "wall_s": 21.46,
+      "n_imag": 0,
+      "lowest_5_cm1": [
+        15.55,
+        119.26,
+        134.38,
+        203.86,
+        225.59
+      ]
+    },
+    {
+      "rid": "rxnqm_36_RXN_0000188742",
+      "side": "B",
+      "tag": "k15_conn",
+      "k": 15,
+      "ok": true,
+      "wall_s": 83.06,
+      "n_imag": 0,
+      "lowest_5_cm1": [
+        41.82,
+        61.48,
+        98.22,
+        105.06,
+        130.07
+      ]
+    },
+    {
+      "rid": "rxnqm_36_RXN_0000188742",
+      "side": "B",
+      "tag": "m_ref",
+      "k": null,
+      "ok": true,
+      "wall_s": 80.54,
+      "n_imag": 0,
+      "lowest_5_cm1": [
+        35.86,
+        42.91,
+        53.93,
+        80.1,
+        115.44
+      ]
+    },
+    {
+      "rid": "t1x_015_rxn9167",
+      "side": "B",
+      "tag": "k5_conn",
+      "k": 5,
+      "ok": true,
+      "wall_s": 12.38,
+      "n_imag": 0,
+      "lowest_5_cm1": [
+        125.53,
+        129.18,
+        269.85,
+        375.43,
+        572.68
+      ]
+    },
+    {
+      "rid": "t1x_015_rxn9167",
+      "side": "B",
+      "tag": "m_ref",
+      "k": null,
+      "ok": true,
+      "wall_s": 12.98,
+      "n_imag": 0,
+      "lowest_5_cm1": [
+        142.69,
+        327.75,
+        366.59,
+        376.74,
+        586.9
+      ]
+    },
+    {
+      "rid": "t1x_048_rxn1659",
+      "side": "B",
+      "tag": "k5_stereo",
+      "k": 5,
+      "ok": true,
+      "wall_s": 14.64,
+      "n_imag": 0,
+      "lowest_5_cm1": [
+        123.28,
+        201.47,
+        371.9,
+        386.67,
+        422.1
+      ]
+    },
+    {
+      "rid": "t1x_048_rxn1659",
+      "side": "B",
+      "tag": "m_ref",
+      "k": null,
+      "ok": true,
+      "wall_s": 15.4,
+      "n_imag": 0,
+      "lowest_5_cm1": [
+        123.94,
+        201.19,
+        369.44,
+        386.68,
+        421.05
+      ]
+    }
+  ],
+  "interventions": [
+    {
+      "kind": "small1_then_default",
+      "rid": "rxnqm_01_RXN_0000015041",
+      "side": "F",
+      "k": 10,
+      "n_small": 1,
+      "stage1_trace": [
+        {
+          "cycle": 1,
+          "e_eh": -597.811785236957,
+          "rms_grad": 0.0024064057,
+          "max_grad": 0.0106678546,
+          "rms_step": 0.0088388348,
+          "max_step": 0.0244671988
+        }
+      ],
+      "stage2_orca": {
+        "rc": 0,
+        "wall_s": 186.984,
+        "terminated_normally": true,
+        "opt_converged": true,
+        "timed_out": false,
+        "opt_cycles": 32,
+        "grad_calls": 32,
+        "e_opt_eh": -597.899565958889
+      },
+      "stage2_trace_first5": [
+        {
+          "cycle": 1,
+          "e_eh": -597.811785236957,
+          "rms_grad": 0.0024064057,
+          "max_grad": 0.0106678546,
+          "rms_step": 0.0530330086,
+          "max_step": 0.1638343244
+        },
+        {
+          "cycle": 2,
+          "e_eh": -597.81252946325,
+          "rms_grad": 0.0038060243,
+          "max_grad": 0.0115012109,
+          "rms_step": 0.0530330086,
+          "max_step": 0.1462696069
+        },
+        {
+          "cycle": 3,
+          "e_eh": -597.813401642377,
+          "rms_grad": 0.0061109338,
+          "max_grad": 0.0164953954,
+          "rms_step": 0.0530330086,
+          "max_step": 0.1374351547
+        },
+        {
+          "cycle": 4,
+          "e_eh": -597.82235034169,
+          "rms_grad": 0.0147745351,
+          "max_grad": 0.0403843478,
+          "rms_step": 0.0530330086,
+          "max_step": 0.1514513597
+        },
+        {
+          "cycle": 5,
+          "e_eh": -597.791817392614,
+          "rms_grad": 0.2252468428,
+          "max_grad": 1.0713748956,
+          "rms_step": 0.0353553391,
+          "max_step": 0.1678812231
+        }
+      ],
+      "fidelity": {
+        "graph_eq": true,
+        "stereo_inv": false,
+        "rmsd_so3_all": 0.84389,
+        "rmsd_o3_all": 0.84389,
+        "rmsd_so3_heavy": 0.6645,
+        "max_dihedral_deg": 73.17,
+        "n_dihedrals": 3,
+        "dE_kcal": 0.6735,
+        "level1_graph": true,
+        "level2_stereo": true,
+        "level3_conf": false,
+        "level4_min": false,
+        "err_class": "conformer_switch"
+      }
+    },
+    {
+      "kind": "small2_then_default",
+      "rid": "rxnqm_01_RXN_0000015041",
+      "side": "F",
+      "k": 10,
+      "n_small": 2,
+      "stage1_trace": [
+        {
+          "cycle": 1,
+          "e_eh": -597.811785236957,
+          "rms_grad": 0.0024064057,
+          "max_grad": 0.0106678546,
+          "rms_step": 0.0088388348,
+          "max_step": 0.0244671988
+        },
+        {
+          "cycle": 2,
+          "e_eh": -597.812267744475,
+          "rms_grad": 0.0023254113,
+          "max_grad": 0.0095457833,
+          "rms_step": 0.0088388348,
+          "max_step": 0.0356458133
+        }
+      ],
+      "stage2_orca": {
+        "rc": 0,
+        "wall_s": 186.179,
+        "terminated_normally": true,
+        "opt_converged": true,
+        "timed_out": false,
+        "opt_cycles": 33,
+        "grad_calls": 33,
+        "e_opt_eh": -597.899559396697
+      },
+      "stage2_trace_first5": [
+        {
+          "cycle": 1,
+          "e_eh": -597.812258678132,
+          "rms_grad": 0.0023262175,
+          "max_grad": 0.0095493361,
+          "rms_step": 0.0530330086,
+          "max_step": 0.1625904253
+        },
+        {
+          "cycle": 2,
+          "e_eh": -597.813282682074,
+          "rms_grad": 0.0040736607,
+          "max_grad": 0.0127470846,
+          "rms_step": 0.0530330086,
+          "max_step": 0.1555183813
+        },
+        {
+          "cycle": 3,
+          "e_eh": -597.816039061876,
+          "rms_grad": 0.0079224699,
+          "max_grad": 0.0227959623,
+          "rms_step": 0.0589373227,
+          "max_step": 0.1603958355
+        },
+        {
+          "cycle": 4,
+          "e_eh": -597.824641517038,
+          "rms_grad": 0.0172432616,
+          "max_grad": 0.0469612617,
+          "rms_step": 0.0530330086,
+          "max_step": 0.1953569519
+        },
+        {
+          "cycle": 5,
+          "e_eh": -597.831657534992,
+          "rms_grad": 0.0631414935,
+          "max_grad": 0.3034408566,
+          "rms_step": 0.0353553391,
+          "max_step": 0.1135762742
+        }
+      ],
+      "fidelity": {
+        "graph_eq": true,
+        "stereo_inv": false,
+        "rmsd_so3_all": 0.8382,
+        "rmsd_o3_all": 0.8382,
+        "rmsd_so3_heavy": 0.65799,
+        "max_dihedral_deg": 72.07,
+        "n_dihedrals": 3,
+        "dE_kcal": 0.6776,
+        "level1_graph": true,
+        "level2_stereo": true,
+        "level3_conf": false,
+        "level4_min": false,
+        "err_class": "conformer_switch"
+      }
+    },
+    {
+      "kind": "small5_then_default",
+      "rid": "rxnqm_01_RXN_0000015041",
+      "side": "F",
+      "k": 10,
+      "n_small": 5,
+      "stage1_trace": [
+        {
+          "cycle": 1,
+          "e_eh": -597.811785236957,
+          "rms_grad": 0.0024064057,
+          "max_grad": 0.0106678546,
+          "rms_step": 0.0088388348,
+          "max_step": 0.0244671988
+        },
+        {
+          "cycle": 2,
+          "e_eh": -597.812267744475,
+          "rms_grad": 0.0023254113,
+          "max_grad": 0.0095457833,
+          "rms_step": 0.0088388348,
+          "max_step": 0.0356458133
+        },
+        {
+          "cycle": 3,
+          "e_eh": -597.812884377527,
+          "rms_grad": 0.002459924,
+          "max_grad": 0.0066117359,
+          "rms_step": 0.0088388348,
+          "max_step": 0.0326559307
+        },
+        {
+          "cycle": 4,
+          "e_eh": -597.813557258172,
+          "rms_grad": 0.00310665,
+          "max_grad": 0.0081938718,
+          "rms_step": 0.0088388348,
+          "max_step": 0.0297559058
+        },
+        {
+          "cycle": 5,
+          "e_eh": -597.814394672728,
+          "rms_grad": 0.004147756,
+          "max_grad": 0.0114405012,
+          "rms_step": 0.0088388348,
+          "max_step": 0.0273952094
+        }
+      ],
+      "stage2_orca": {
+        "rc": 0,
+        "wall_s": 231.401,
+        "terminated_normally": false,
+        "opt_converged": false,
+        "timed_out": false,
+        "opt_cycles": 2,
+        "grad_calls": 0,
+        "e_opt_eh": null
+      },
+      "stage2_trace_first5": [
+        {
+          "cycle": 1
+        },
+        {
+          "cycle": 41
+        }
+      ],
+      "fidelity": {}
+    },
+    {
+      "kind": "small1_then_default",
+      "rid": "rxnqm_01_RXN_0000015041",
+      "side": "F",
+      "k": 15,
+      "n_small": 1,
+      "stage1_trace": [
+        {
+          "cycle": 1,
+          "e_eh": -597.812039408012,
+          "rms_grad": 0.0024546206,
+          "max_grad": 0.0107680886,
+          "rms_step": 0.0088388348,
+          "max_step": 0.024175591
+        }
+      ],
+      "stage2_orca": {
+        "rc": 0,
+        "wall_s": 464.167,
+        "terminated_normally": true,
+        "opt_converged": true,
+        "timed_out": false,
+        "opt_cycles": 77,
+        "grad_calls": 77,
+        "e_opt_eh": -597.967501708476
+      },
+      "stage2_trace_first5": [
+        {
+          "cycle": 1,
+          "e_eh": -597.812039408012,
+          "rms_grad": 0.0024546206,
+          "max_grad": 0.0107680886,
+          "rms_step": 0.0530330086,
+          "max_step": 0.1616712432
+        },
+        {
+          "cycle": 2,
+          "e_eh": -597.812878751517,
+          "rms_grad": 0.0041538712,
+          "max_grad": 0.0124842207,
+          "rms_step": 0.0530330086,
+          "max_step": 0.1469741454
+        },
+        {
+          "cycle": 3,
+          "e_eh": -597.814316807379,
+          "rms_grad": 0.00692372,
+          "max_grad": 0.0190548895,
+          "rms_step": 0.0795495129,
+          "max_step": 0.1846148307
+        },
+        {
+          "cycle": 4,
+          "e_eh": -597.829222001663,
+          "rms_grad": 0.0169505036,
+          "max_grad": 0.0589955827,
+          "rms_step": 0.1145925829,
+          "max_step": 0.3
+        },
+        {
+          "cycle": 5,
+          "e_eh": -597.102580907117,
+          "rms_grad": 1.0326783322,
+          "max_grad": 3.2268522882,
+          "rms_step": 0.0795495129,
+          "max_step": 0.2478422745
+        }
+      ],
+      "fidelity": {
+        "graph_eq": false,
+        "stereo_inv": false,
+        "rmsd_so3_all": 1.68661,
+        "rmsd_o3_all": 1.68562,
+        "rmsd_so3_heavy": 0.93626,
+        "max_dihedral_deg": 115.91,
+        "n_dihedrals": 3,
+        "dE_kcal": -41.9569,
+        "level1_graph": false,
+        "level2_stereo": false,
+        "level3_conf": false,
+        "level4_min": false,
+        "err_class": "connectivity_switch"
+      }
+    },
+    {
+      "kind": "small2_then_default",
+      "rid": "rxnqm_01_RXN_0000015041",
+      "side": "F",
+      "k": 15,
+      "n_small": 2,
+      "stage1_trace": [
+        {
+          "cycle": 1,
+          "e_eh": -597.812039408012,
+          "rms_grad": 0.0024546206,
+          "max_grad": 0.0107680886,
+          "rms_step": 0.0088388348,
+          "max_step": 0.024175591
+        },
+        {
+          "cycle": 2,
+          "e_eh": -597.812555882976,
+          "rms_grad": 0.0024880971,
+          "max_grad": 0.0098791205,
+          "rms_step": 0.0088388348,
+          "max_step": 0.0352900324
+        }
+      ],
+      "stage2_orca": {
+        "rc": 0,
+        "wall_s": 193.437,
+        "terminated_normally": true,
+        "opt_converged": true,
+        "timed_out": false,
+        "opt_cycles": 34,
+        "grad_calls": 34,
+        "e_opt_eh": -597.899564415872
+      },
+      "stage2_trace_first5": [
+        {
+          "cycle": 1,
+          "e_eh": -597.812545297302,
+          "rms_grad": 0.0024889948,
+          "max_grad": 0.0098832013,
+          "rms_step": 0.0530330086,
+          "max_step": 0.1602052013
+        },
+        {
+          "cycle": 2,
+          "e_eh": -597.813746071828,
+          "rms_grad": 0.0045452281,
+          "max_grad": 0.0141575432,
+          "rms_step": 0.0530330086,
+          "max_step": 0.1549255253
+        },
+        {
+          "cycle": 3,
+          "e_eh": -597.817204941454,
+          "rms_grad": 0.0092822049,
+          "max_grad": 0.0263388612,
+          "rms_step": 0.0717834482,
+          "max_step": 0.1906017248
+        },
+        {
+          "cycle": 4,
+          "e_eh": -597.827990082554,
+          "rms_grad": 0.0196541481,
+          "max_grad": 0.0492439077,
+          "rms_step": 0.0530330086,
+          "max_step": 0.2178959335
+        },
+        {
+          "cycle": 5,
+          "e_eh": -597.833957890855,
+          "rms_grad": 0.0638971542,
+          "max_grad": 0.3070540577,
+          "rms_step": 0.0353553391,
+          "max_step": 0.1050243794
+        }
+      ],
+      "fidelity": {
+        "graph_eq": true,
+        "stereo_inv": false,
+        "rmsd_so3_all": 0.84007,
+        "rmsd_o3_all": 0.84007,
+        "rmsd_so3_heavy": 0.65976,
+        "max_dihedral_deg": 72.32,
+        "n_dihedrals": 3,
+        "dE_kcal": 0.6744,
+        "level1_graph": true,
+        "level2_stereo": true,
+        "level3_conf": false,
+        "level4_min": false,
+        "err_class": "conformer_switch"
+      }
+    },
+    {
+      "kind": "small5_then_default",
+      "rid": "rxnqm_01_RXN_0000015041",
+      "side": "F",
+      "k": 15,
+      "n_small": 5,
+      "stage1_trace": [
+        {
+          "cycle": 1,
+          "e_eh": -597.812039408012,
+          "rms_grad": 0.0024546206,
+          "max_grad": 0.0107680886,
+          "rms_step": 0.0088388348,
+          "max_step": 0.024175591
+        },
+        {
+          "cycle": 2,
+          "e_eh": -597.812555882976,
+          "rms_grad": 0.0024880971,
+          "max_grad": 0.0098791205,
+          "rms_step": 0.0088388348,
+          "max_step": 0.0352900324
+        },
+        {
+          "cycle": 3,
+          "e_eh": -597.813229562721,
+          "rms_grad": 0.0028213539,
+          "max_grad": 0.0071360438,
+          "rms_step": 0.0088388348,
+          "max_step": 0.0345602244
+        },
+        {
+          "cycle": 4,
+          "e_eh": -597.813963882863,
+          "rms_grad": 0.0036558069,
+          "max_grad": 0.0093162488,
+          "rms_step": 0.0088388348,
+          "max_step": 0.0324587127
+        },
+        {
+          "cycle": 5,
+          "e_eh": -597.814858385769,
+          "rms_grad": 0.0049720637,
+          "max_grad": 0.0131194241,
+          "rms_step": 0.0088388348,
+          "max_step": 0.0305549511
+        }
+      ],
+      "stage2_orca": {
+        "rc": 0,
+        "wall_s": 336.14,
+        "terminated_normally": true,
+        "opt_converged": true,
+        "timed_out": false,
+        "opt_cycles": 60,
+        "grad_calls": 60,
+        "e_opt_eh": -597.900636185586
+      },
+      "stage2_trace_first5": [
+        {
+          "cycle": 1,
+          "e_eh": -597.814522800868,
+          "rms_grad": 0.0030969417,
+          "max_grad": 0.0089590366,
+          "rms_step": 0.0433012702,
+          "max_step": 0.166484568
+        },
+        {
+          "cycle": 2,
+          "e_eh": -597.817421141323,
+          "rms_grad": 0.003797659,
+          "max_grad": 0.0128313874,
+          "rms_step": 0.0433012702,
+          "max_step": 0.146233106
+        },
+        {
+          "cycle": 3,
+          "e_eh": -597.822642387601,
+          "rms_grad": 0.0064868583,
+          "max_grad": 0.022602293,
+          "rms_step": 0.0288675135,
+          "max_step": 0.0833724807
+        },
+        {
+          "cycle": 4,
+          "e_eh": -597.82974788943,
+          "rms_grad": 0.0098188453,
+          "max_grad": 0.0334350409,
+          "rms_step": 0.0288675135,
+          "max_step": 0.077117077
+        },
+        {
+          "cycle": 5,
+          "e_eh": -597.841904659316,
+          "rms_grad": 0.0133669891,
+          "max_grad": 0.0425518323,
+          "rms_step": 0.019245009,
+          "max_step": 0.0659020822
+        }
+      ],
+      "fidelity": {
+        "graph_eq": true,
+        "stereo_inv": false,
+        "rmsd_so3_all": 0.00194,
+        "rmsd_o3_all": 0.00194,
+        "rmsd_so3_heavy": 0.00181,
+        "max_dihedral_deg": 0.25,
+        "n_dihedrals": 3,
+        "dE_kcal": 0.0019,
+        "level1_graph": true,
+        "level2_stereo": true,
+        "level3_conf": true,
+        "level4_min": true,
+        "err_class": "exact_match"
+      }
+    }
+  ]
+}

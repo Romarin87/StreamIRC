@@ -1,0 +1,56 @@
+[
+  {
+    "rid": "t1x_015_rxn9167",
+    "side": "B",
+    "k": 4,
+    "wall_s": 90.1,
+    "n_transverse_modes": 17,
+    "n_imag_transverse": 1,
+    "freq_min_perp_cm1": -258.72,
+    "freq_tangent_cm1": -332.25,
+    "lowest_5_perp_cm1": [
+      -258.72,
+      120.04,
+      283.12,
+      443.59,
+      530.55
+    ],
+    "cos_vmin_dm_at_k5": null
+  },
+  {
+    "rid": "t1x_015_rxn9167",
+    "side": "B",
+    "k": 5,
+    "wall_s": 89.6,
+    "n_transverse_modes": 17,
+    "n_imag_transverse": 0,
+    "freq_min_perp_cm1": 104.63,
+    "freq_tangent_cm1": 448.94,
+    "lowest_5_perp_cm1": [
+      104.63,
+      219.96,
+      373.58,
+      430.66,
+      592.11
+    ],
+    "cos_vmin_dm_at_k5": null
+  },
+  {
+    "rid": "t1x_015_rxn9167",
+    "side": "B",
+    "k": 6,
+    "wall_s": 89.7,
+    "n_transverse_modes": 17,
+    "n_imag_transverse": 0,
+    "freq_min_perp_cm1": 105.99,
+    "freq_tangent_cm1": 658.95,
+    "lowest_5_perp_cm1": [
+      105.99,
+      227.03,
+      424.46,
+      442.07,
+      594.24
+    ],
+    "cos_vmin_dm_at_k5": null
+  }
+]

@@ -1,0 +1,61 @@
+{
+  "m_ref": {
+    "tag": "m_ref",
+    "rc": 0,
+    "wall_s": 1993.1,
+    "converged": true,
+    "n_cycles": 16,
+    "n_imag": 0,
+    "lowest_freqs_cm1": [
+      24.28,
+      29.6,
+      47.16,
+      61.88,
+      69.3,
+      85.64,
+      108.21,
+      112.87
+    ],
+    "e_eh": -483.63013468
+  },
+  "k5": {
+    "tag": "k5",
+    "rc": 0,
+    "wall_s": 3135.4,
+    "converged": true,
+    "n_cycles": 35,
+    "n_imag": 0,
+    "lowest_freqs_cm1": [
+      22.93,
+      30.73,
+      46.89,
+      62.58,
+      69.9,
+      85.13,
+      108.14,
+      112.9
+    ],
+    "e_eh": -483.63013488
+  },
+  "tightopt_pair_fidelity": {
+    "n_frags": 2,
+    "pass_L1": true,
+    "pass_L1_iso": true,
+    "pass_L2": true,
+    "pass_L3a": true,
+    "pass_L3b": true,
+    "pass_L4": true,
+    "pass_L4_energy_only": true,
+    "stereo_o3_inv": false,
+    "stereo_tet_flips": 0,
+    "stereo_tet_checked": 1,
+    "stereo_ez_flips": 0,
+    "stereo_ez_checked": 0,
+    "pf_so3_all": 0.01332,
+    "pf_so3_heavy": 0.00182,
+    "pf_o3_all": 0.01332,
+    "wc_so3_all": 0.03177,
+    "wc_so3_heavy": 0.02279,
+    "dE_kcal": -0.0001
+  }
+}

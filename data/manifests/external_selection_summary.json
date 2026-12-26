@@ -1,0 +1,102 @@
+{
+  "frozen_utc": "2026-12-20T11:05:24.804873+00:00",
+  "source_dataset": "Stuyver, Jorner & Coley, Sci. Data 2023 (10.1038/s41597-023-01977-8), GitHub coleygroup/dipolar_cycloaddition_dataset",
+  "full_dataset_csv_sha256": "5f08c6b2dc04dd3ae11c74b2e0251a595b230915c7196d7a67e96bfac7f1e12d",
+  "seed": 42,
+  "max_total_atoms": 36,
+  "blinded_columns_used": [
+    "rxn_id",
+    "rxn_smiles",
+    "solvent"
+  ],
+  "blinded_columns_excluded": [
+    "G_act",
+    "G_r",
+    "TS_xyz",
+    "energies.csv"
+  ],
+  "total_csv_rows": 5269,
+  "four_domain_formula_overlap_excluded": 2,
+  "eligible_unique_reactant_pairs": 452,
+  "stratum_pool_counts": {
+    "allyl_nitrogen__strained_cyclic": 21,
+    "allyl_nitrogen__unstrained_acyclic": 135,
+    "oxygen_mesoionic__strained_cyclic": 16,
+    "oxygen_mesoionic__unstrained_acyclic": 117,
+    "propargyl_linear__strained_cyclic": 31,
+    "propargyl_linear__unstrained_acyclic": 132
+  },
+  "selected_counts_by_cohort": {
+    "pilot": 6,
+    "formal_batch1": 24,
+    "formal_batch2": 24
+  },
+  "pilot_ext_ids": [
+    "ext32_0074",
+    "ext32_3309",
+    "ext32_0142",
+    "ext32_4089",
+    "ext32_0159",
+    "ext32_3300"
+  ],
+  "pilot_rxn_ids": [
+    74,
+    3309,
+    142,
+    4089,
+    159,
+    3300
+  ],
+  "formal_batch1_rxn_ids": [
+    271,
+    683,
+    354,
+    167,
+    3390,
+    411,
+    3592,
+    3490,
+    44,
+    465,
+    314,
+    287,
+    450,
+    3901,
+    3549,
+    379,
+    199,
+    27,
+    49,
+    477,
+    3284,
+    4,
+    91,
+    233
+  ],
+  "formal_batch2_rxn_ids": [
+    553,
+    413,
+    291,
+    793,
+    3639,
+    3457,
+    3328,
+    3280,
+    433,
+    952,
+    114,
+    1040,
+    3716,
+    251,
+    3487,
+    3802,
+    718,
+    702,
+    148,
+    283,
+    3232,
+    3341,
+    569,
+    395
+  ]
+}

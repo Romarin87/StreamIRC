@@ -1,0 +1,16 @@
+reaction_id,domain,side,nat_so3,nat_o3,neg_scale,neg_persist,neg_deep_scale,energy_mode,trigger_frame,total_frames,pair,ratio
+mobh35_r21_Ta,MOBH35,F,True,True,1.25,2,1.12,trigger_drop,1,5,0-30,1.2464
+mobh35_r21_Ta,MOBH35,B,True,True,1.25,2,1.12,trigger_drop,1,5,0-42,1.2467
+mobh35_r21_Ta,MOBH35,F,True,True,1.25,2,None,trigger_drop,1,5,0-30,1.2464
+mobh35_r21_Ta,MOBH35,B,True,True,1.25,2,None,trigger_drop,1,5,0-42,1.2467
+mobh35_r21_Ta,MOBH35,F,True,True,1.25,3,1.12,trigger_drop,2,5,0-30,1.2454
+mobh35_r21_Ta,MOBH35,B,True,True,1.25,3,1.12,trigger_drop,2,5,0-42,1.2455
+mobh35_r21_Ta,MOBH35,F,True,True,1.25,3,None,trigger_drop,2,5,0-30,1.2454
+mobh35_r21_Ta,MOBH35,B,True,True,1.25,3,None,trigger_drop,2,5,0-42,1.2455
+mobh35_r21_Ta,MOBH35,F,True,True,1.25,5,1.12,trigger_drop,4,5,0-30,1.2453
+mobh35_r21_Ta,MOBH35,B,True,True,1.25,5,1.12,trigger_drop,4,5,0-42,1.2454
+mobh35_r21_Ta,MOBH35,F,True,True,1.25,5,None,trigger_drop,4,5,0-30,1.2453
+mobh35_r21_Ta,MOBH35,B,True,True,1.25,5,None,trigger_drop,4,5,0-42,1.2454
+t1x_058_rxn1186,T1x,F,True,True,1.15,2,1.12,trigger_drop,1,51,3-7,1.1002
+t1x_058_rxn1186,T1x,F,True,True,1.2,2,1.12,trigger_drop,1,51,3-7,1.1002
+t1x_058_rxn1186,T1x,F,True,True,1.25,2,1.12,trigger_drop,1,51,3-7,1.1002

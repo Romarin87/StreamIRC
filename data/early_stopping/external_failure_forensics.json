@@ -1,0 +1,591 @@
+[
+  {
+    "path": "results/paper1_v2/a5_formal_b1/ext32_0027/cohort_A/B_first/status.json",
+    "summary": {
+      "status": "complete",
+      "total_walltime_s": 3915.1155512332916,
+      "stages": {
+        "irc_b_walltime_s": 1412.074683189392,
+        "irc_b_opt_walltime_s": 760.6171743869781,
+        "irc_f_walltime_s": 1488.4585599899292,
+        "irc_f_opt_walltime_s": 253.9651336669922
+      },
+      "mode": "l1_l2",
+      "first_direction": "B",
+      "early_abort": false
+    }
+  },
+  {
+    "path": "results/paper1_v2/a5_formal_b1/ext32_0027/cohort_A/F_first/status.json",
+    "summary": {
+      "status": "complete",
+      "total_walltime_s": 3989.5035622119904,
+      "stages": {
+        "irc_f_walltime_s": 1583.501928806305,
+        "irc_f_opt_walltime_s": 254.73215293884277,
+        "irc_b_walltime_s": 1391.093982219696,
+        "irc_b_opt_walltime_s": 760.1754982471466
+      },
+      "mode": "l1_l2",
+      "first_direction": "F",
+      "early_abort": false
+    }
+  },
+  {
+    "path": "results/paper1_v2/a5_formal_b1/ext32_0027/cohort_A/native/status.json",
+    "summary": {
+      "status": "complete",
+      "total_walltime_s": 9602.071066856384,
+      "stages": {
+        "irc_walltime_s": 8566.343036413193,
+        "irc_f_opt_walltime_s": 249.36849212646484,
+        "irc_b_opt_walltime_s": 786.3595383167267
+      },
+      "mode": "native"
+    }
+  },
+  {
+    "path": "results/paper1_v2/a5_formal_b1/ext32_0233/cohort_A/B_first/status.json",
+    "summary": {
+      "status": "complete",
+      "total_walltime_s": 5156.550774097443,
+      "stages": {
+        "irc_b_walltime_s": 1765.2750098705292,
+        "irc_b_opt_walltime_s": 283.07376623153687,
+        "irc_f_walltime_s": 524.2461800575256,
+        "irc_f_opt_walltime_s": 2583.955817937851
+      },
+      "mode": "l1_l2",
+      "first_direction": "B",
+      "early_abort": false
+    }
+  },
+  {
+    "path": "results/paper1_v2/a5_formal_b1/ext32_0233/cohort_A/F_first/status.json",
+    "summary": {
+      "status": "complete",
+      "total_walltime_s": 5275.199237823486,
+      "stages": {
+        "irc_f_walltime_s": 537.2891438007355,
+        "irc_f_opt_walltime_s": 2585.6610465049744,
+        "irc_b_walltime_s": 1749.2649478912354,
+        "irc_b_opt_walltime_s": 402.98409962654114
+      },
+      "mode": "l1_l2",
+      "first_direction": "F",
+      "early_abort": false
+    }
+  },
+  {
+    "path": "results/paper1_v2/a5_formal_b1/ext32_0233/cohort_A/native/status.json",
+    "summary": {
+      "status": "complete",
+      "total_walltime_s": 11401.416331768036,
+      "stages": {
+        "irc_walltime_s": 9051.250122070312,
+        "irc_f_opt_walltime_s": 2032.374359846115,
+        "irc_b_opt_walltime_s": 317.7918498516083
+      },
+      "mode": "native"
+    }
+  },
+  {
+    "path": "results/paper1_v2/a5_formal_b1/ext32_0287/cohort_A/B_first/status.json",
+    "summary": {
+      "status": "early_aborted",
+      "total_walltime_s": 1770.8750040531158,
+      "stages": {
+        "irc_b_walltime_s": 403.24433493614197,
+        "irc_b_opt_walltime_s": 1003.4116988182068,
+        "irc_f_walltime_s": 364.2189702987671
+      },
+      "mode": "l1_l2",
+      "first_direction": "B",
+      "early_abort": true
+    }
+  },
+  {
+    "path": "results/paper1_v2/a5_formal_b1/ext32_0287/cohort_A/F_first/status.json",
+    "summary": {
+      "status": "complete",
+      "total_walltime_s": 8289.62147450447,
+      "stages": {
+        "irc_f_walltime_s": 332.13311100006104,
+        "irc_f_opt_walltime_s": 620.72656083107,
+        "irc_f_fallback_walltime_s": 5672.035660028458,
+        "irc_f_opt_fallback_walltime_s": 272.880530834198,
+        "irc_b_walltime_s": 391.26175570487976,
+        "irc_b_opt_walltime_s": 1000.5838561058044
+      },
+      "mode": "l1_l2",
+      "first_direction": "F",
+      "early_abort": false
+    }
+  },
+  {
+    "path": "results/paper1_v2/a5_formal_b1/ext32_0287/cohort_A/native/status.json",
+    "summary": {
+      "status": "complete",
+      "total_walltime_s": 11306.161990642548,
+      "stages": {
+        "irc_walltime_s": 10490.181962490082,
+        "irc_f_opt_walltime_s": 239.9774272441864,
+        "irc_b_opt_walltime_s": 576.0026009082794
+      },
+      "mode": "native"
+    }
+  },
+  {
+    "path": "results/paper1_v2/a5_formal_b1/ext32_0379/cohort_A/B_first/status.json",
+    "summary": {
+      "status": "complete",
+      "total_walltime_s": 3970.8747131824493,
+      "stages": {
+        "irc_b_walltime_s": 1192.449455022812,
+        "irc_b_opt_walltime_s": 753.500794172287,
+        "irc_f_walltime_s": 794.7468616962433,
+        "irc_f_opt_walltime_s": 1230.1776022911072
+      },
+      "mode": "l1_l2",
+      "first_direction": "B",
+      "early_abort": false
+    }
+  },
+  {
+    "path": "results/paper1_v2/a5_formal_b1/ext32_0379/cohort_A/F_first/status.json",
+    "summary": {
+      "status": "complete",
+      "total_walltime_s": 4003.589434862137,
+      "stages": {
+        "irc_f_walltime_s": 809.8374512195587,
+        "irc_f_opt_walltime_s": 1245.2381856441498,
+        "irc_b_walltime_s": 1187.328135251999,
+        "irc_b_opt_walltime_s": 761.1856627464294
+      },
+      "mode": "l1_l2",
+      "first_direction": "F",
+      "early_abort": false
+    }
+  },
+  {
+    "path": "results/paper1_v2/a5_formal_b1/ext32_0379/cohort_A/native/status.json",
+    "summary": {
+      "status": "complete",
+      "total_walltime_s": 6249.500595331192,
+      "stages": {
+        "irc_walltime_s": 4050.8514292240143,
+        "irc_f_opt_walltime_s": 1415.9960479736328,
+        "irc_b_opt_walltime_s": 782.6531181335449
+      },
+      "mode": "native"
+    }
+  },
+  {
+    "path": "results/paper1_v2/a5_formal_b1/ext32_3284/cohort_A/B_first/status.json",
+    "summary": {
+      "status": "complete",
+      "total_walltime_s": 1881.9538130760193,
+      "stages": {
+        "irc_b_walltime_s": 521.2574150562286,
+        "irc_b_opt_walltime_s": 255.57825589179993,
+        "irc_f_walltime_s": 213.0873384475708,
+        "irc_f_opt_walltime_s": 892.0308036804199
+      },
+      "mode": "l1_l2",
+      "first_direction": "B",
+      "early_abort": false
+    }
+  },
+  {
+    "path": "results/paper1_v2/a5_formal_b1/ext32_3284/cohort_A/F_first/status.json",
+    "summary": {
+      "status": "complete",
+      "total_walltime_s": 1920.776890039444,
+      "stages": {
+        "irc_f_walltime_s": 216.1144003868103,
+        "irc_f_opt_walltime_s": 893.5377686023712,
+        "irc_b_walltime_s": 542.4381041526794,
+        "irc_b_opt_walltime_s": 268.686616897583
+      },
+      "mode": "l1_l2",
+      "first_direction": "F",
+      "early_abort": false
+    }
+  },
+  {
+    "path": "results/paper1_v2/a5_formal_b1/ext32_3284/cohort_A/native/status.json",
+    "summary": {
+      "status": "complete",
+      "total_walltime_s": 4161.254274129868,
+      "stages": {
+        "irc_walltime_s": 3733.6060094833374,
+        "irc_f_opt_walltime_s": 305.91087555885315,
+        "irc_b_opt_walltime_s": 121.737389087677
+      },
+      "mode": "native"
+    }
+  },
+  {
+    "path": "results/paper1_v2/a5_formal_b1/ext32_3490/cohort_A/B_first/status.json",
+    "summary": {
+      "status": "complete",
+      "total_walltime_s": 1785.613704919815,
+      "stages": {
+        "irc_b_walltime_s": 239.18299794197083,
+        "irc_b_opt_walltime_s": 636.2322118282318,
+        "irc_f_walltime_s": 419.3630232810974,
+        "irc_f_opt_walltime_s": 490.835471868515
+      },
+      "mode": "l1_l2",
+      "first_direction": "B",
+      "early_abort": false
+    }
+  },
+  {
+    "path": "results/paper1_v2/a5_formal_b1/ext32_3490/cohort_A/F_first/status.json",
+    "summary": {
+      "status": "complete",
+      "total_walltime_s": 1794.8399512767792,
+      "stages": {
+        "irc_f_walltime_s": 422.36454796791077,
+        "irc_f_opt_walltime_s": 494.17227578163147,
+        "irc_b_walltime_s": 243.18250226974487,
+        "irc_b_opt_walltime_s": 635.1206252574921
+      },
+      "mode": "l1_l2",
+      "first_direction": "F",
+      "early_abort": false
+    }
+  },
+  {
+    "path": "results/paper1_v2/a5_formal_b1/ext32_3490/cohort_A/native/status.json",
+    "summary": {
+      "status": "complete",
+      "total_walltime_s": 4542.214943885803,
+      "stages": {
+        "irc_walltime_s": 3665.164329767227,
+        "irc_f_opt_walltime_s": 411.7812283039093,
+        "irc_b_opt_walltime_s": 465.26938581466675
+      },
+      "mode": "native"
+    }
+  },
+  {
+    "path": "results/paper1_v2/a5_formal_b1_cohortB/ext32_0027/cohort_B/pose_1_faceP_endo/verify/B_first/status.json",
+    "summary": {
+      "status": "complete",
+      "total_walltime_s": 1404.0511739253998,
+      "stages": {
+        "irc_b_walltime_s": 461.24542903900146,
+        "irc_b_opt_walltime_s": 200.1199722290039,
+        "irc_f_walltime_s": 240.09214329719543,
+        "irc_f_opt_walltime_s": 502.593629360199
+      },
+      "mode": "l1_l2",
+      "first_direction": "B",
+      "early_abort": false
+    }
+  },
+  {
+    "path": "results/paper1_v2/a5_formal_b1_cohortB/ext32_0027/cohort_B/pose_1_faceP_endo/verify/F_first/status.json",
+    "summary": {
+      "status": "early_aborted",
+      "total_walltime_s": 745.2860453128815,
+      "stages": {
+        "irc_f_walltime_s": 245.1119785308838,
+        "irc_f_opt_walltime_s": 500.1740667819977
+      },
+      "mode": "l1_l2",
+      "first_direction": "F",
+      "early_abort": true
+    }
+  },
+  {
+    "path": "results/paper1_v2/a5_formal_b1_cohortB/ext32_0027/cohort_B/pose_1_faceP_endo/verify/native/status.json",
+    "summary": {
+      "status": "complete",
+      "total_walltime_s": 2054.6027801036835,
+      "stages": {
+        "irc_walltime_s": 1444.7828192710876,
+        "irc_f_opt_walltime_s": 481.41803765296936,
+        "irc_b_opt_walltime_s": 128.40192317962646
+      },
+      "mode": "native"
+    }
+  },
+  {
+    "path": "results/paper1_v2/a5_formal_b1_cohortB/ext32_0027/cohort_B/pose_2_faceM_exo/verify/B_first/status.json",
+    "summary": {
+      "status": "complete",
+      "total_walltime_s": 6918.739094734192,
+      "stages": {
+        "irc_b_walltime_s": 3590.6044204235077,
+        "irc_b_opt_walltime_s": 127.13277792930603,
+        "irc_f_walltime_s": 3093.6271471977234,
+        "irc_f_opt_walltime_s": 107.37474918365479
+      },
+      "mode": "l1_l2",
+      "first_direction": "B",
+      "early_abort": false
+    }
+  },
+  {
+    "path": "results/paper1_v2/a5_formal_b1_cohortB/ext32_0027/cohort_B/pose_2_faceM_exo/verify/F_first/status.json",
+    "summary": {
+      "status": "complete",
+      "total_walltime_s": 7055.257036209106,
+      "stages": {
+        "irc_f_walltime_s": 3181.986967563629,
+        "irc_f_opt_walltime_s": 109.92257261276245,
+        "irc_b_walltime_s": 3647.4671235084534,
+        "irc_b_opt_walltime_s": 115.88037252426147
+      },
+      "mode": "l1_l2",
+      "first_direction": "F",
+      "early_abort": false
+    }
+  },
+  {
+    "path": "results/paper1_v2/a5_formal_b1_cohortB/ext32_0027/cohort_B/pose_2_faceM_exo/verify/native/status.json",
+    "summary": {
+      "status": "complete",
+      "total_walltime_s": 6401.8831243515015,
+      "stages": {
+        "irc_walltime_s": 6184.635392904282,
+        "irc_f_opt_walltime_s": 101.67179894447327,
+        "irc_b_opt_walltime_s": 115.57593250274658
+      },
+      "mode": "native"
+    }
+  },
+  {
+    "path": "results/paper1_v2/a5_formal_b1_cohortB/ext32_0233/cohort_B/pose_2_faceM_exo/verify/B_first/status.json",
+    "summary": {
+      "status": "complete",
+      "total_walltime_s": 1819.4496467113495,
+      "stages": {
+        "irc_b_walltime_s": 549.3366754055023,
+        "irc_b_opt_walltime_s": 253.06828832626343,
+        "irc_f_walltime_s": 347.1374890804291,
+        "irc_f_opt_walltime_s": 669.9071938991547
+      },
+      "mode": "l1_l2",
+      "first_direction": "B",
+      "early_abort": false
+    }
+  },
+  {
+    "path": "results/paper1_v2/a5_formal_b1_cohortB/ext32_0233/cohort_B/pose_2_faceM_exo/verify/F_first/status.json",
+    "summary": {
+      "status": "early_aborted",
+      "total_walltime_s": 1034.9360485076904,
+      "stages": {
+        "irc_f_walltime_s": 351.1391155719757,
+        "irc_f_opt_walltime_s": 683.7969329357147
+      },
+      "mode": "l1_l2",
+      "first_direction": "F",
+      "early_abort": true
+    }
+  },
+  {
+    "path": "results/paper1_v2/a5_formal_b1_cohortB/ext32_0233/cohort_B/pose_2_faceM_exo/verify/native/status.json",
+    "summary": {
+      "status": "complete",
+      "total_walltime_s": 3050.0156104564667,
+      "stages": {
+        "irc_walltime_s": 2187.401256799698,
+        "irc_f_opt_walltime_s": 666.4820072650909,
+        "irc_b_opt_walltime_s": 196.13234639167786
+      },
+      "mode": "native"
+    }
+  },
+  {
+    "path": "results/paper1_v2/a5_formal_b1_cohortB/ext32_0287/cohort_B/pose_1_faceP_endo/verify/B_first/status.json",
+    "summary": {
+      "status": "early_aborted",
+      "total_walltime_s": 207.10087060928345,
+      "stages": {
+        "irc_b_walltime_s": 207.10087060928345
+      },
+      "mode": "l1_l2",
+      "first_direction": "B",
+      "early_abort": true
+    }
+  },
+  {
+    "path": "results/paper1_v2/a5_formal_b1_cohortB/ext32_0287/cohort_B/pose_1_faceP_endo/verify/F_first/status.json",
+    "summary": {
+      "status": "early_aborted",
+      "total_walltime_s": 205.0938582420349,
+      "stages": {
+        "irc_f_walltime_s": 205.0938582420349
+      },
+      "mode": "l1_l2",
+      "first_direction": "F",
+      "early_abort": true
+    }
+  },
+  {
+    "path": "results/paper1_v2/a5_formal_b1_cohortB/ext32_0287/cohort_B/pose_1_faceP_endo/verify/native/status.json",
+    "summary": {
+      "status": "complete",
+      "total_walltime_s": 2534.2297275066376,
+      "stages": {
+        "irc_walltime_s": 1285.599242925644,
+        "irc_f_opt_walltime_s": 551.526554107666,
+        "irc_b_opt_walltime_s": 697.1039304733276
+      },
+      "mode": "native"
+    }
+  },
+  {
+    "path": "results/paper1_v2/a5_formal_b1_cohortB/ext32_0379/cohort_B/pose_0_faceP_exo/verify/B_first/status.json",
+    "summary": {
+      "status": "early_aborted",
+      "total_walltime_s": 4723.493970155716,
+      "stages": {
+        "irc_b_walltime_s": 4723.493970155716
+      },
+      "mode": "l1_l2",
+      "first_direction": "B",
+      "early_abort": true
+    }
+  },
+  {
+    "path": "results/paper1_v2/a5_formal_b1_cohortB/ext32_0379/cohort_B/pose_0_faceP_exo/verify/F_first/status.json",
+    "summary": {
+      "status": "early_aborted",
+      "total_walltime_s": 6606.671222925186,
+      "stages": {
+        "irc_f_walltime_s": 387.17071866989136,
+        "irc_f_opt_walltime_s": 1417.1403942108154,
+        "irc_b_walltime_s": 4802.360110044479
+      },
+      "mode": "l1_l2",
+      "first_direction": "F",
+      "early_abort": true
+    }
+  },
+  {
+    "path": "results/paper1_v2/a5_formal_b1_cohortB/ext32_0379/cohort_B/pose_0_faceP_exo/verify/native/status.json",
+    "summary": {
+      "status": "complete",
+      "total_walltime_s": 9181.383916139603,
+      "stages": {
+        "irc_walltime_s": 7034.7678835392,
+        "irc_f_opt_walltime_s": 1439.5720443725586,
+        "irc_b_opt_walltime_s": 707.0439882278442
+      },
+      "mode": "native"
+    }
+  },
+  {
+    "path": "results/paper1_v2/a5_formal_b1_cohortB/ext32_3284/cohort_B/pose_0_faceP_exo/verify/B_first/status.json",
+    "summary": {
+      "status": "early_aborted",
+      "total_walltime_s": 3146.9811646938324,
+      "stages": {
+        "irc_b_walltime_s": 3146.9811646938324
+      },
+      "mode": "l1_l2",
+      "first_direction": "B",
+      "early_abort": true
+    }
+  },
+  {
+    "path": "results/paper1_v2/a5_formal_b1_cohortB/ext32_3284/cohort_B/pose_0_faceP_exo/verify/F_first/status.json",
+    "summary": {
+      "status": "early_aborted",
+      "total_walltime_s": 6308.590472698212,
+      "stages": {
+        "irc_f_walltime_s": 2924.233512401581,
+        "irc_f_opt_walltime_s": 242.12841844558716,
+        "irc_b_walltime_s": 3142.2285418510437
+      },
+      "mode": "l1_l2",
+      "first_direction": "F",
+      "early_abort": true
+    }
+  },
+  {
+    "path": "results/paper1_v2/a5_formal_b1_cohortB/ext32_3284/cohort_B/pose_0_faceP_exo/verify/native/status.json",
+    "summary": {
+      "status": "complete",
+      "total_walltime_s": 10542.56585264206,
+      "stages": {
+        "irc_walltime_s": 8805.359050273895,
+        "irc_f_opt_walltime_s": 265.373699426651,
+        "irc_b_opt_walltime_s": 1471.833102941513
+      },
+      "mode": "native"
+    }
+  },
+  {
+    "path": "results/paper1_v2/a5_formal_b1_cohortB/ext32_3284/cohort_B/pose_1_faceP_endo/verify/B_first/status.json",
+    "summary": {
+      "status": "failed",
+      "error": "parse_complete_xyz_frames() got an unexpected keyword argument 'expected_symbols'",
+      "total_walltime_s": 0,
+      "stages": {},
+      "mode": "l1_l2"
+    }
+  },
+  {
+    "path": "results/paper1_v2/a5_formal_b1_cohortB/ext32_3284/cohort_B/pose_1_faceP_endo/verify/F_first/status.json",
+    "summary": {
+      "status": "failed",
+      "error": "parse_complete_xyz_frames() got an unexpected keyword argument 'expected_symbols'",
+      "total_walltime_s": 0,
+      "stages": {},
+      "mode": "l1_l2"
+    }
+  },
+  {
+    "path": "results/paper1_v2/a5_formal_b1_cohortB/ext32_3284/cohort_B/pose_1_faceP_endo/verify/native/status.json",
+    "summary": {
+      "status": "complete",
+      "total_walltime_s": 7778.988518953323,
+      "stages": {
+        "irc_walltime_s": 7572.41148853302,
+        "irc_f_opt_walltime_s": 94.64782357215881,
+        "irc_b_opt_walltime_s": 111.92920684814453
+      },
+      "mode": "native"
+    }
+  },
+  {
+    "path": "results/paper1_v2/a5_formal_b1_cohortB/ext32_3490/cohort_B/pose_2_faceM_exo/verify/B_first/status.json",
+    "summary": {
+      "status": "failed",
+      "error": "irc_b failed without normal termination",
+      "total_walltime_s": 0,
+      "stages": {},
+      "mode": "l1_l2"
+    }
+  },
+  {
+    "path": "results/paper1_v2/a5_formal_b1_cohortB/ext32_3490/cohort_B/pose_2_faceM_exo/verify/F_first/status.json",
+    "summary": {
+      "status": "failed",
+      "error": "irc_f failed without normal termination",
+      "total_walltime_s": 0,
+      "stages": {},
+      "mode": "l1_l2"
+    }
+  },
+  {
+    "path": "results/paper1_v2/a5_formal_b1_cohortB/ext32_3490/cohort_B/pose_2_faceM_exo/verify/native/status.json",
+    "summary": {
+      "status": "complete",
+      "total_walltime_s": 1271.193188905716,
+      "stages": {
+        "irc_walltime_s": 1029.2465085983276,
+        "irc_f_opt_walltime_s": 121.34269952774048,
+        "irc_b_opt_walltime_s": 120.60398077964783
+      },
+      "mode": "native"
+    }
+  }
+]

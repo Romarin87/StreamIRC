@@ -1,0 +1,4336 @@
+{
+  "n_cands": 45,
+  "match_v1": {
+    "F": 26,
+    "B": 27
+  },
+  "match_v2": {
+    "F": 38,
+    "B": 38
+  },
+  "total_checked": {
+    "F": 39,
+    "B": 39
+  },
+  "rows": [
+    {
+      "cohort": "A",
+      "cid": "A__ext32_0004",
+      "ext_id": "ext32_0004",
+      "nat_cert": true,
+      "nat_ep": {
+        "F": "R",
+        "B": "P"
+      },
+      "n_F": 73,
+      "n_B": 71,
+      "nat_wall_s": 6975.107450246811,
+      "F_first_v1": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "R"
+        },
+        "s2": {
+          "decision": "abort_neg",
+          "reason": "same_basin_collision_R",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "R"
+        },
+        "cert": false,
+        "est_wall_s": 844.7
+      },
+      "F_first_v2": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 9,
+          "pred_endpoint": "R"
+        },
+        "s2": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_P",
+          "trigger_frame_idx": 11,
+          "pred_endpoint": "P"
+        },
+        "cert": true,
+        "est_wall_s": 1641.8
+      },
+      "F_first_live": {
+        "s1": [
+          "handoff_pos",
+          "c2_topology_lock_R",
+          10
+        ],
+        "s2": [
+          "handoff_pos",
+          "c2_topology_lock_P",
+          12
+        ],
+        "cert": true,
+        "status": "complete",
+        "wall_s": 1560.6251158714294
+      },
+      "B_first_v1": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "R"
+        },
+        "s2": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "R"
+        },
+        "cert": true,
+        "est_wall_s": 4318.6
+      },
+      "B_first_v2": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_P",
+          "trigger_frame_idx": 11,
+          "pred_endpoint": "P"
+        },
+        "s2": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 9,
+          "pred_endpoint": "R"
+        },
+        "cert": true,
+        "est_wall_s": 1641.8
+      },
+      "B_first_live": {
+        "s1": [
+          "handoff_pos",
+          "c2_topology_lock_P",
+          12
+        ],
+        "s2": [
+          "handoff_pos",
+          "c2_topology_lock_R",
+          10
+        ],
+        "cert": true,
+        "status": "complete",
+        "wall_s": 1584.204525232315
+      }
+    },
+    {
+      "cohort": "A",
+      "cid": "A__ext32_0027",
+      "ext_id": "ext32_0027",
+      "nat_cert": true,
+      "nat_ep": {
+        "F": "P",
+        "B": "R"
+      },
+      "n_F": 66,
+      "n_B": 87,
+      "nat_wall_s": 9602.071066856384,
+      "F_first_v1": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "R"
+        },
+        "s2": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "R"
+        },
+        "cert": true,
+        "est_wall_s": 5428.3
+      },
+      "F_first_v2": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_P",
+          "trigger_frame_idx": 26,
+          "pred_endpoint": "P"
+        },
+        "s2": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 27,
+          "pred_endpoint": "R"
+        },
+        "cert": true,
+        "est_wall_s": 4115.1
+      },
+      "F_first_live": {
+        "s1": [
+          "handoff_pos",
+          "c2_topology_lock_P",
+          27
+        ],
+        "s2": [
+          "handoff_pos",
+          "c2_topology_lock_R",
+          28
+        ],
+        "cert": true,
+        "status": "complete",
+        "wall_s": 3989.5035622119904
+      },
+      "B_first_v1": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "R"
+        },
+        "s2": {
+          "decision": "abort_neg",
+          "reason": "same_basin_collision_R",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "R"
+        },
+        "cert": false,
+        "est_wall_s": 1234.3
+      },
+      "B_first_v2": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 27,
+          "pred_endpoint": "R"
+        },
+        "s2": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_P",
+          "trigger_frame_idx": 26,
+          "pred_endpoint": "P"
+        },
+        "cert": true,
+        "est_wall_s": 4115.1
+      },
+      "B_first_live": {
+        "s1": [
+          "handoff_pos",
+          "c2_topology_lock_R",
+          28
+        ],
+        "s2": [
+          "handoff_pos",
+          "c2_topology_lock_P",
+          27
+        ],
+        "cert": true,
+        "status": "complete",
+        "wall_s": 3915.1155512332916
+      }
+    },
+    {
+      "cohort": "A",
+      "cid": "A__ext32_0044",
+      "ext_id": "ext32_0044",
+      "nat_cert": true,
+      "nat_ep": {
+        "F": "R",
+        "B": "P"
+      },
+      "n_F": 6,
+      "n_B": 58,
+      "nat_wall_s": 4128.316096782684,
+      "F_first_v1": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "R"
+        },
+        "s2": {
+          "decision": "abort_neg",
+          "reason": "same_basin_collision_R",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "R"
+        },
+        "cert": false,
+        "est_wall_s": 946.3
+      },
+      "F_first_v2": {
+        "s1": {
+          "decision": "completed",
+          "reason": "irc_converged",
+          "trigger_frame_idx": 5,
+          "pred_endpoint": null
+        },
+        "s2": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_P",
+          "trigger_frame_idx": 20,
+          "pred_endpoint": "P"
+        },
+        "cert": true,
+        "est_wall_s": 2151.2
+      },
+      "F_first_live": {
+        "s1": [
+          "completed",
+          "irc_converged",
+          6
+        ],
+        "s2": [
+          "handoff_pos",
+          "c2_topology_lock_P",
+          21
+        ],
+        "cert": true,
+        "status": "complete",
+        "wall_s": 2419.7550797462463
+      },
+      "B_first_v1": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "R"
+        },
+        "s2": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "R"
+        },
+        "cert": true,
+        "est_wall_s": 4424.9
+      },
+      "B_first_v2": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_P",
+          "trigger_frame_idx": 20,
+          "pred_endpoint": "P"
+        },
+        "s2": {
+          "decision": "completed",
+          "reason": "irc_converged",
+          "trigger_frame_idx": 5,
+          "pred_endpoint": null
+        },
+        "cert": true,
+        "est_wall_s": 2151.2
+      },
+      "B_first_live": {
+        "s1": [
+          "handoff_pos",
+          "c2_topology_lock_P",
+          21
+        ],
+        "s2": [
+          "completed",
+          "irc_converged",
+          6
+        ],
+        "cert": true,
+        "status": "complete",
+        "wall_s": 2433.108636856079
+      }
+    },
+    {
+      "cohort": "A",
+      "cid": "A__ext32_0049",
+      "ext_id": "ext32_0049",
+      "nat_cert": true,
+      "nat_ep": {
+        "F": "R",
+        "B": "P"
+      },
+      "n_F": 75,
+      "n_B": 64,
+      "nat_wall_s": 8304.764238834381,
+      "F_first_v1": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "R"
+        },
+        "s2": {
+          "decision": "abort_neg",
+          "reason": "same_basin_collision_R",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "R"
+        },
+        "cert": false,
+        "est_wall_s": 1280.2
+      },
+      "F_first_v2": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 23,
+          "pred_endpoint": "R"
+        },
+        "s2": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_P",
+          "trigger_frame_idx": 9,
+          "pred_endpoint": "P"
+        },
+        "cert": true,
+        "est_wall_s": 2913.1
+      },
+      "F_first_live": {
+        "s1": [
+          "handoff_pos",
+          "c2_topology_lock_R",
+          24
+        ],
+        "s2": [
+          "handoff_pos",
+          "c2_topology_lock_P",
+          10
+        ],
+        "cert": true,
+        "status": "complete",
+        "wall_s": 3040.9693281650543
+      },
+      "B_first_v1": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "R"
+        },
+        "s2": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "R"
+        },
+        "cert": true,
+        "est_wall_s": 5162.3
+      },
+      "B_first_v2": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_P",
+          "trigger_frame_idx": 9,
+          "pred_endpoint": "P"
+        },
+        "s2": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 23,
+          "pred_endpoint": "R"
+        },
+        "cert": true,
+        "est_wall_s": 2913.1
+      },
+      "B_first_live": {
+        "s1": [
+          "handoff_pos",
+          "c2_topology_lock_P",
+          10
+        ],
+        "s2": [
+          "handoff_pos",
+          "c2_topology_lock_R",
+          24
+        ],
+        "cert": true,
+        "status": "complete",
+        "wall_s": 3091.061363697052
+      }
+    },
+    {
+      "cohort": "A",
+      "cid": "A__ext32_0091",
+      "ext_id": "ext32_0091",
+      "nat_cert": false,
+      "nat_ep": {
+        "F": "R",
+        "B": null
+      },
+      "n_F": 4,
+      "n_B": 36,
+      "nat_wall_s": 4228.597054004669,
+      "F_first_v1": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "R"
+        },
+        "s2": {
+          "decision": "completed",
+          "reason": "irc_converged",
+          "trigger_frame_idx": 35,
+          "pred_endpoint": null
+        },
+        "cert": false,
+        "est_wall_s": 4228.6
+      },
+      "F_first_v2": {
+        "s1": {
+          "decision": "completed",
+          "reason": "irc_converged",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": null
+        },
+        "s2": {
+          "decision": "completed",
+          "reason": "irc_converged",
+          "trigger_frame_idx": 35,
+          "pred_endpoint": null
+        },
+        "cert": false,
+        "est_wall_s": 4228.6
+      },
+      "F_first_live": {
+        "s1": [
+          "completed",
+          "irc_converged",
+          4
+        ],
+        "s2": [
+          "completed",
+          "irc_converged",
+          36
+        ],
+        "cert": false,
+        "status": "complete",
+        "wall_s": 4372.663418531418
+      },
+      "B_first_v1": {
+        "s1": {
+          "decision": "completed",
+          "reason": "irc_converged",
+          "trigger_frame_idx": 35,
+          "pred_endpoint": null
+        },
+        "s2": null,
+        "cert": false,
+        "est_wall_s": 2576.1
+      },
+      "B_first_v2": {
+        "s1": {
+          "decision": "completed",
+          "reason": "irc_converged",
+          "trigger_frame_idx": 35,
+          "pred_endpoint": null
+        },
+        "s2": null,
+        "cert": false,
+        "est_wall_s": 2576.1
+      },
+      "B_first_live": {
+        "s1": [
+          "completed",
+          "irc_converged",
+          36
+        ],
+        "s2": null,
+        "cert": false,
+        "status": "early_aborted",
+        "wall_s": 2642.0049407482147
+      }
+    },
+    {
+      "cohort": "A",
+      "cid": "A__ext32_0199",
+      "ext_id": "ext32_0199",
+      "nat_cert": true,
+      "nat_ep": {
+        "F": "R",
+        "B": "P"
+      },
+      "n_F": 6,
+      "n_B": 65,
+      "nat_wall_s": 5535.819533109665,
+      "F_first_v1": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "R"
+        },
+        "s2": {
+          "decision": "abort_neg",
+          "reason": "same_basin_collision_R",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "R"
+        },
+        "cert": false,
+        "est_wall_s": 1106.6
+      },
+      "F_first_v2": {
+        "s1": {
+          "decision": "completed",
+          "reason": "irc_converged",
+          "trigger_frame_idx": 5,
+          "pred_endpoint": null
+        },
+        "s2": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_P",
+          "trigger_frame_idx": 28,
+          "pred_endpoint": "P"
+        },
+        "cert": true,
+        "est_wall_s": 3204.3
+      },
+      "F_first_live": {
+        "s1": [
+          "completed",
+          "irc_converged",
+          6
+        ],
+        "s2": [
+          "handoff_pos",
+          "c2_topology_lock_P",
+          29
+        ],
+        "cert": true,
+        "status": "complete",
+        "wall_s": 3290.2084035873413
+      },
+      "B_first_v1": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "R"
+        },
+        "s2": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "R"
+        },
+        "cert": true,
+        "est_wall_s": 6014.4
+      },
+      "B_first_v2": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_P",
+          "trigger_frame_idx": 28,
+          "pred_endpoint": "P"
+        },
+        "s2": {
+          "decision": "completed",
+          "reason": "irc_converged",
+          "trigger_frame_idx": 5,
+          "pred_endpoint": null
+        },
+        "cert": true,
+        "est_wall_s": 3204.3
+      },
+      "B_first_live": {
+        "s1": [
+          "handoff_pos",
+          "c2_topology_lock_P",
+          29
+        ],
+        "s2": [
+          "completed",
+          "irc_converged",
+          6
+        ],
+        "cert": true,
+        "status": "complete",
+        "wall_s": 3309.7387478351593
+      }
+    },
+    {
+      "cohort": "A",
+      "cid": "A__ext32_0233",
+      "ext_id": "ext32_0233",
+      "nat_cert": true,
+      "nat_ep": {
+        "F": "R",
+        "B": "P"
+      },
+      "n_F": 61,
+      "n_B": 87,
+      "nat_wall_s": 11401.416331768036,
+      "F_first_v1": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "R"
+        },
+        "s2": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_P",
+          "trigger_frame_idx": 26,
+          "pred_endpoint": "P"
+        },
+        "cert": true,
+        "est_wall_s": 4246.0
+      },
+      "F_first_v2": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 7,
+          "pred_endpoint": "R"
+        },
+        "s2": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_P",
+          "trigger_frame_idx": 26,
+          "pred_endpoint": "P"
+        },
+        "cert": true,
+        "est_wall_s": 4490.7
+      },
+      "F_first_live": {
+        "s1": [
+          "handoff_pos",
+          "c2_topology_lock_R",
+          8
+        ],
+        "s2": [
+          "handoff_pos",
+          "c2_topology_lock_P",
+          27
+        ],
+        "cert": true,
+        "status": "complete",
+        "wall_s": 5275.199237823486
+      },
+      "B_first_v1": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_P",
+          "trigger_frame_idx": 26,
+          "pred_endpoint": "P"
+        },
+        "s2": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "R"
+        },
+        "cert": true,
+        "est_wall_s": 4246.0
+      },
+      "B_first_v2": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_P",
+          "trigger_frame_idx": 26,
+          "pred_endpoint": "P"
+        },
+        "s2": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 7,
+          "pred_endpoint": "R"
+        },
+        "cert": true,
+        "est_wall_s": 4490.7
+      },
+      "B_first_live": {
+        "s1": [
+          "handoff_pos",
+          "c2_topology_lock_P",
+          27
+        ],
+        "s2": [
+          "handoff_pos",
+          "c2_topology_lock_R",
+          8
+        ],
+        "cert": true,
+        "status": "complete",
+        "wall_s": 5156.550774097443
+      }
+    },
+    {
+      "cohort": "A",
+      "cid": "A__ext32_0271",
+      "ext_id": "ext32_0271",
+      "nat_cert": true,
+      "nat_ep": {
+        "F": "P",
+        "B": "R"
+      },
+      "n_F": 39,
+      "n_B": 71,
+      "nat_wall_s": 8439.5432472229,
+      "F_first_v1": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_P",
+          "trigger_frame_idx": 9,
+          "pred_endpoint": "P"
+        },
+        "s2": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "R"
+        },
+        "cert": true,
+        "est_wall_s": 1846.6
+      },
+      "F_first_v2": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_P",
+          "trigger_frame_idx": 9,
+          "pred_endpoint": "P"
+        },
+        "s2": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 10,
+          "pred_endpoint": "R"
+        },
+        "cert": true,
+        "est_wall_s": 2327.3
+      },
+      "F_first_live": {
+        "s1": [
+          "handoff_pos",
+          "c2_topology_lock_P",
+          10
+        ],
+        "s2": [
+          "handoff_pos",
+          "c2_topology_lock_R",
+          4
+        ],
+        "cert": true,
+        "status": "complete",
+        "wall_s": 2510.664090156555
+      },
+      "B_first_v1": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "R"
+        },
+        "s2": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_P",
+          "trigger_frame_idx": 9,
+          "pred_endpoint": "P"
+        },
+        "cert": true,
+        "est_wall_s": 1846.6
+      },
+      "B_first_v2": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 10,
+          "pred_endpoint": "R"
+        },
+        "s2": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_P",
+          "trigger_frame_idx": 9,
+          "pred_endpoint": "P"
+        },
+        "cert": true,
+        "est_wall_s": 2327.3
+      },
+      "B_first_live": {
+        "s1": [
+          "handoff_pos",
+          "c2_topology_lock_R",
+          4
+        ],
+        "s2": [
+          "handoff_pos",
+          "c2_topology_lock_P",
+          10
+        ],
+        "cert": true,
+        "status": "complete",
+        "wall_s": 2147.004198074341
+      }
+    },
+    {
+      "cohort": "A",
+      "cid": "A__ext32_0287",
+      "ext_id": "ext32_0287",
+      "nat_cert": true,
+      "nat_ep": {
+        "F": "P",
+        "B": "R"
+      },
+      "n_F": 75,
+      "n_B": 52,
+      "nat_wall_s": 11306.161990642548,
+      "F_first_v1": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "R"
+        },
+        "s2": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "R"
+        },
+        "cert": true,
+        "est_wall_s": 7911.7
+      },
+      "F_first_v2": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_P",
+          "trigger_frame_idx": 30,
+          "pred_endpoint": "P"
+        },
+        "s2": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 17,
+          "pred_endpoint": "R"
+        },
+        "cert": true,
+        "est_wall_s": 4863.4
+      },
+      "F_first_live": {
+        "s1": [
+          "handoff_pos",
+          "c2_topology_lock_R",
+          4
+        ],
+        "s2": [
+          "handoff_pos",
+          "c2_topology_lock_R",
+          4
+        ],
+        "cert": true,
+        "status": "complete",
+        "wall_s": 8289.62147450447
+      },
+      "B_first_v1": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "R"
+        },
+        "s2": {
+          "decision": "abort_neg",
+          "reason": "same_basin_collision_R",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "R"
+        },
+        "cert": false,
+        "est_wall_s": 1236.8
+      },
+      "B_first_v2": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 17,
+          "pred_endpoint": "R"
+        },
+        "s2": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_P",
+          "trigger_frame_idx": 30,
+          "pred_endpoint": "P"
+        },
+        "cert": true,
+        "est_wall_s": 4863.4
+      },
+      "B_first_live": {
+        "s1": [
+          "handoff_pos",
+          "c2_topology_lock_R",
+          4
+        ],
+        "s2": [
+          "abort_neg",
+          "same_basin_collision_R",
+          4
+        ],
+        "cert": false,
+        "status": "early_aborted",
+        "wall_s": 1770.8750040531158
+      }
+    },
+    {
+      "cohort": "A",
+      "cid": "A__ext32_0314",
+      "ext_id": "ext32_0314",
+      "nat_cert": true,
+      "nat_ep": {
+        "F": "P",
+        "B": "R"
+      },
+      "n_F": 70,
+      "n_B": 4,
+      "nat_wall_s": 6768.629509449005,
+      "F_first_v1": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "R"
+        },
+        "s2": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "R"
+        },
+        "cert": true,
+        "est_wall_s": 7408.2
+      },
+      "F_first_v2": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_P",
+          "trigger_frame_idx": 13,
+          "pred_endpoint": "P"
+        },
+        "s2": {
+          "decision": "completed",
+          "reason": "irc_converged",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": null
+        },
+        "cert": true,
+        "est_wall_s": 2658.9
+      },
+      "F_first_live": {
+        "s1": [
+          "handoff_pos",
+          "c2_topology_lock_P",
+          14
+        ],
+        "s2": [
+          "completed",
+          "irc_converged",
+          4
+        ],
+        "cert": true,
+        "status": "complete",
+        "wall_s": 2993.3791296482086
+      },
+      "B_first_v1": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "R"
+        },
+        "s2": {
+          "decision": "abort_neg",
+          "reason": "same_basin_collision_R",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "R"
+        },
+        "cert": false,
+        "est_wall_s": 1579.0
+      },
+      "B_first_v2": {
+        "s1": {
+          "decision": "completed",
+          "reason": "irc_converged",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": null
+        },
+        "s2": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_P",
+          "trigger_frame_idx": 13,
+          "pred_endpoint": "P"
+        },
+        "cert": true,
+        "est_wall_s": 2658.9
+      },
+      "B_first_live": {
+        "s1": [
+          "completed",
+          "irc_converged",
+          4
+        ],
+        "s2": [
+          "handoff_pos",
+          "c2_topology_lock_P",
+          14
+        ],
+        "cert": true,
+        "status": "complete",
+        "wall_s": 3160.6936781406403
+      }
+    },
+    {
+      "cohort": "A",
+      "cid": "A__ext32_0354",
+      "ext_id": "ext32_0354",
+      "nat_cert": true,
+      "nat_ep": {
+        "F": "P",
+        "B": "R"
+      },
+      "n_F": 100,
+      "n_B": 30,
+      "nat_wall_s": 12535.85853266716,
+      "F_first_v1": {
+        "s1": {
+          "decision": "completed",
+          "reason": "irc_converged",
+          "trigger_frame_idx": 99,
+          "pred_endpoint": null
+        },
+        "s2": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "R"
+        },
+        "cert": true,
+        "est_wall_s": 10530.3
+      },
+      "F_first_v2": {
+        "s1": {
+          "decision": "completed",
+          "reason": "irc_converged",
+          "trigger_frame_idx": 99,
+          "pred_endpoint": null
+        },
+        "s2": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 14,
+          "pred_endpoint": "R"
+        },
+        "cert": true,
+        "est_wall_s": 11378.8
+      },
+      "F_first_live": {
+        "s1": [
+          "completed",
+          "irc_converged",
+          100
+        ],
+        "s2": [
+          "handoff_pos",
+          "c2_topology_lock_R",
+          4
+        ],
+        "cert": true,
+        "status": "complete",
+        "wall_s": 10560.806460618973
+      },
+      "B_first_v1": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "R"
+        },
+        "s2": {
+          "decision": "completed",
+          "reason": "irc_converged",
+          "trigger_frame_idx": 99,
+          "pred_endpoint": null
+        },
+        "cert": true,
+        "est_wall_s": 10530.3
+      },
+      "B_first_v2": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 14,
+          "pred_endpoint": "R"
+        },
+        "s2": {
+          "decision": "completed",
+          "reason": "irc_converged",
+          "trigger_frame_idx": 99,
+          "pred_endpoint": null
+        },
+        "cert": true,
+        "est_wall_s": 11378.8
+      },
+      "B_first_live": {
+        "s1": [
+          "handoff_pos",
+          "c2_topology_lock_R",
+          4
+        ],
+        "s2": [
+          "completed",
+          "irc_converged",
+          100
+        ],
+        "cert": true,
+        "status": "complete",
+        "wall_s": 10370.84123969078
+      }
+    },
+    {
+      "cohort": "A",
+      "cid": "A__ext32_0379",
+      "ext_id": "ext32_0379",
+      "nat_cert": true,
+      "nat_ep": {
+        "F": "R",
+        "B": "P"
+      },
+      "n_F": 11,
+      "n_B": 47,
+      "nat_wall_s": 6249.500595331192,
+      "F_first_v1": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "R"
+        },
+        "s2": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_P",
+          "trigger_frame_idx": 16,
+          "pred_endpoint": "P"
+        },
+        "cert": true,
+        "est_wall_s": 3665.3
+      },
+      "F_first_v2": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 10,
+          "pred_endpoint": "R"
+        },
+        "s2": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_P",
+          "trigger_frame_idx": 16,
+          "pred_endpoint": "P"
+        },
+        "cert": true,
+        "est_wall_s": 4154.2
+      },
+      "F_first_live": {
+        "s1": [
+          "handoff_pos",
+          "c2_topology_lock_R",
+          11
+        ],
+        "s2": [
+          "handoff_pos",
+          "c2_topology_lock_P",
+          17
+        ],
+        "cert": true,
+        "status": "complete",
+        "wall_s": 4003.589434862137
+      },
+      "B_first_v1": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_P",
+          "trigger_frame_idx": 16,
+          "pred_endpoint": "P"
+        },
+        "s2": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "R"
+        },
+        "cert": true,
+        "est_wall_s": 3665.3
+      },
+      "B_first_v2": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_P",
+          "trigger_frame_idx": 16,
+          "pred_endpoint": "P"
+        },
+        "s2": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 10,
+          "pred_endpoint": "R"
+        },
+        "cert": true,
+        "est_wall_s": 4154.2
+      },
+      "B_first_live": {
+        "s1": [
+          "handoff_pos",
+          "c2_topology_lock_P",
+          17
+        ],
+        "s2": [
+          "handoff_pos",
+          "c2_topology_lock_R",
+          11
+        ],
+        "cert": true,
+        "status": "complete",
+        "wall_s": 3970.8747131824493
+      }
+    },
+    {
+      "cohort": "A",
+      "cid": "A__ext32_0411",
+      "ext_id": "ext32_0411",
+      "nat_cert": true,
+      "nat_ep": {
+        "F": "R",
+        "B": "P"
+      },
+      "n_F": 30,
+      "n_B": 24,
+      "nat_wall_s": 7887.464426279068,
+      "F_first_v1": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "R"
+        },
+        "s2": {
+          "decision": "completed",
+          "reason": "irc_converged",
+          "trigger_frame_idx": 23,
+          "pred_endpoint": null
+        },
+        "cert": true,
+        "est_wall_s": 5478.3
+      },
+      "F_first_v2": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 27,
+          "pred_endpoint": "R"
+        },
+        "s2": {
+          "decision": "completed",
+          "reason": "irc_converged",
+          "trigger_frame_idx": 23,
+          "pred_endpoint": null
+        },
+        "cert": true,
+        "est_wall_s": 7702.1
+      },
+      "F_first_live": {
+        "s1": [
+          "handoff_pos",
+          "c2_topology_lock_R",
+          4
+        ],
+        "s2": [
+          "completed",
+          "irc_converged",
+          24
+        ],
+        "cert": true,
+        "status": "complete",
+        "wall_s": 5009.553295373917
+      },
+      "B_first_v1": {
+        "s1": {
+          "decision": "completed",
+          "reason": "irc_converged",
+          "trigger_frame_idx": 23,
+          "pred_endpoint": null
+        },
+        "s2": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "R"
+        },
+        "cert": true,
+        "est_wall_s": 5478.3
+      },
+      "B_first_v2": {
+        "s1": {
+          "decision": "completed",
+          "reason": "irc_converged",
+          "trigger_frame_idx": 23,
+          "pred_endpoint": null
+        },
+        "s2": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 27,
+          "pred_endpoint": "R"
+        },
+        "cert": true,
+        "est_wall_s": 7702.1
+      },
+      "B_first_live": {
+        "s1": [
+          "completed",
+          "irc_converged",
+          24
+        ],
+        "s2": [
+          "handoff_pos",
+          "c2_topology_lock_R",
+          4
+        ],
+        "cert": true,
+        "status": "complete",
+        "wall_s": 5030.694037914276
+      }
+    },
+    {
+      "cohort": "A",
+      "cid": "A__ext32_0450",
+      "ext_id": "ext32_0450",
+      "nat_cert": true,
+      "nat_ep": {
+        "F": "P",
+        "B": "R"
+      },
+      "n_F": 25,
+      "n_B": 41,
+      "nat_wall_s": 5715.014925956726,
+      "F_first_v1": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_P",
+          "trigger_frame_idx": 7,
+          "pred_endpoint": "P"
+        },
+        "s2": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "R"
+        },
+        "cert": true,
+        "est_wall_s": 1907.1
+      },
+      "F_first_v2": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_P",
+          "trigger_frame_idx": 7,
+          "pred_endpoint": "P"
+        },
+        "s2": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 4,
+          "pred_endpoint": "R"
+        },
+        "cert": true,
+        "est_wall_s": 1977.6
+      },
+      "F_first_live": {
+        "s1": [
+          "handoff_pos",
+          "c2_topology_lock_P",
+          8
+        ],
+        "s2": [
+          "handoff_pos",
+          "c2_topology_lock_R",
+          5
+        ],
+        "cert": true,
+        "status": "complete",
+        "wall_s": 2933.4499447345734
+      },
+      "B_first_v1": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "R"
+        },
+        "s2": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_P",
+          "trigger_frame_idx": 7,
+          "pred_endpoint": "P"
+        },
+        "cert": true,
+        "est_wall_s": 1907.1
+      },
+      "B_first_v2": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 4,
+          "pred_endpoint": "R"
+        },
+        "s2": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_P",
+          "trigger_frame_idx": 7,
+          "pred_endpoint": "P"
+        },
+        "cert": true,
+        "est_wall_s": 1977.6
+      },
+      "B_first_live": {
+        "s1": [
+          "handoff_pos",
+          "c2_topology_lock_R",
+          5
+        ],
+        "s2": [
+          "handoff_pos",
+          "c2_topology_lock_P",
+          8
+        ],
+        "cert": true,
+        "status": "complete",
+        "wall_s": 2968.0152933597565
+      }
+    },
+    {
+      "cohort": "A",
+      "cid": "A__ext32_0465",
+      "ext_id": "ext32_0465",
+      "nat_cert": true,
+      "nat_ep": {
+        "F": "R",
+        "B": "P"
+      },
+      "n_F": 82,
+      "n_B": 59,
+      "nat_wall_s": 13070.814982891083,
+      "F_first_v1": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "R"
+        },
+        "s2": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_P",
+          "trigger_frame_idx": 21,
+          "pred_endpoint": "P"
+        },
+        "cert": true,
+        "est_wall_s": 3402.3
+      },
+      "F_first_v2": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 4,
+          "pred_endpoint": "R"
+        },
+        "s2": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_P",
+          "trigger_frame_idx": 21,
+          "pred_endpoint": "P"
+        },
+        "cert": true,
+        "est_wall_s": 3486.4
+      },
+      "F_first_live": {
+        "s1": [
+          "handoff_pos",
+          "c2_topology_lock_R",
+          5
+        ],
+        "s2": [
+          "handoff_pos",
+          "c2_topology_lock_P",
+          22
+        ],
+        "cert": true,
+        "status": "complete",
+        "wall_s": 3865.099462747574
+      },
+      "B_first_v1": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_P",
+          "trigger_frame_idx": 21,
+          "pred_endpoint": "P"
+        },
+        "s2": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "R"
+        },
+        "cert": true,
+        "est_wall_s": 3402.3
+      },
+      "B_first_v2": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_P",
+          "trigger_frame_idx": 21,
+          "pred_endpoint": "P"
+        },
+        "s2": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 4,
+          "pred_endpoint": "R"
+        },
+        "cert": true,
+        "est_wall_s": 3486.4
+      },
+      "B_first_live": {
+        "s1": [
+          "handoff_pos",
+          "c2_topology_lock_P",
+          22
+        ],
+        "s2": [
+          "handoff_pos",
+          "c2_topology_lock_R",
+          5
+        ],
+        "cert": true,
+        "status": "complete",
+        "wall_s": 3751.093774795532
+      }
+    },
+    {
+      "cohort": "A",
+      "cid": "A__ext32_0477",
+      "ext_id": "ext32_0477",
+      "nat_cert": true,
+      "nat_ep": {
+        "F": "R",
+        "B": "P"
+      },
+      "n_F": 53,
+      "n_B": 25,
+      "nat_wall_s": 7693.751233100891,
+      "F_first_v1": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "R"
+        },
+        "s2": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_P",
+          "trigger_frame_idx": 7,
+          "pred_endpoint": "P"
+        },
+        "cert": true,
+        "est_wall_s": 2402.3
+      },
+      "F_first_v2": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 8,
+          "pred_endpoint": "R"
+        },
+        "s2": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_P",
+          "trigger_frame_idx": 7,
+          "pred_endpoint": "P"
+        },
+        "cert": true,
+        "est_wall_s": 2803.1
+      },
+      "F_first_live": {
+        "s1": [
+          "handoff_pos",
+          "c2_topology_lock_R",
+          9
+        ],
+        "s2": [
+          "handoff_pos",
+          "c2_topology_lock_P",
+          8
+        ],
+        "cert": true,
+        "status": "complete",
+        "wall_s": 2993.3132388591766
+      },
+      "B_first_v1": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_P",
+          "trigger_frame_idx": 7,
+          "pred_endpoint": "P"
+        },
+        "s2": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "R"
+        },
+        "cert": true,
+        "est_wall_s": 2402.3
+      },
+      "B_first_v2": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_P",
+          "trigger_frame_idx": 7,
+          "pred_endpoint": "P"
+        },
+        "s2": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 8,
+          "pred_endpoint": "R"
+        },
+        "cert": true,
+        "est_wall_s": 2803.1
+      },
+      "B_first_live": {
+        "s1": [
+          "handoff_pos",
+          "c2_topology_lock_P",
+          8
+        ],
+        "s2": [
+          "handoff_pos",
+          "c2_topology_lock_R",
+          9
+        ],
+        "cert": true,
+        "status": "complete",
+        "wall_s": 2983.7522983551025
+      }
+    },
+    {
+      "cohort": "A",
+      "cid": "A__ext32_0683",
+      "ext_id": "ext32_0683",
+      "nat_cert": true,
+      "nat_ep": {
+        "F": "R",
+        "B": "P"
+      },
+      "n_F": 65,
+      "n_B": 48,
+      "nat_wall_s": 11732.90822505951,
+      "F_first_v1": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "R"
+        },
+        "s2": {
+          "decision": "abort_neg",
+          "reason": "same_basin_collision_R",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "R"
+        },
+        "cert": false,
+        "est_wall_s": 1716.2
+      },
+      "F_first_v2": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 9,
+          "pred_endpoint": "R"
+        },
+        "s2": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_P",
+          "trigger_frame_idx": 17,
+          "pred_endpoint": "P"
+        },
+        "cert": true,
+        "est_wall_s": 3924.6
+      },
+      "F_first_live": {
+        "s1": [
+          "handoff_pos",
+          "c2_topology_lock_R",
+          10
+        ],
+        "s2": [
+          "handoff_pos",
+          "c2_topology_lock_P",
+          18
+        ],
+        "cert": true,
+        "status": "complete",
+        "wall_s": 4150.587835550308
+      },
+      "B_first_v1": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "R"
+        },
+        "s2": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "R"
+        },
+        "cert": true,
+        "est_wall_s": 6867.8
+      },
+      "B_first_v2": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_P",
+          "trigger_frame_idx": 17,
+          "pred_endpoint": "P"
+        },
+        "s2": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 9,
+          "pred_endpoint": "R"
+        },
+        "cert": true,
+        "est_wall_s": 3924.6
+      },
+      "B_first_live": {
+        "s1": [
+          "handoff_pos",
+          "c2_topology_lock_P",
+          18
+        ],
+        "s2": [
+          "handoff_pos",
+          "c2_topology_lock_R",
+          10
+        ],
+        "cert": true,
+        "status": "complete",
+        "wall_s": 4162.247396469116
+      }
+    },
+    {
+      "cohort": "A",
+      "cid": "A__ext32_3284",
+      "ext_id": "ext32_3284",
+      "nat_cert": true,
+      "nat_ep": {
+        "F": "R",
+        "B": "P"
+      },
+      "n_F": 60,
+      "n_B": 37,
+      "nat_wall_s": 4161.254274129868,
+      "F_first_v1": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "R"
+        },
+        "s2": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_P",
+          "trigger_frame_idx": 12,
+          "pred_endpoint": "P"
+        },
+        "cert": true,
+        "est_wall_s": 1082.0
+      },
+      "F_first_v2": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 4,
+          "pred_endpoint": "R"
+        },
+        "s2": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_P",
+          "trigger_frame_idx": 12,
+          "pred_endpoint": "P"
+        },
+        "cert": true,
+        "est_wall_s": 1120.5
+      },
+      "F_first_live": {
+        "s1": [
+          "handoff_pos",
+          "c2_topology_lock_R",
+          5
+        ],
+        "s2": [
+          "handoff_pos",
+          "c2_topology_lock_P",
+          13
+        ],
+        "cert": true,
+        "status": "complete",
+        "wall_s": 1920.776890039444
+      },
+      "B_first_v1": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_P",
+          "trigger_frame_idx": 12,
+          "pred_endpoint": "P"
+        },
+        "s2": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "R"
+        },
+        "cert": true,
+        "est_wall_s": 1082.0
+      },
+      "B_first_v2": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_P",
+          "trigger_frame_idx": 12,
+          "pred_endpoint": "P"
+        },
+        "s2": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 4,
+          "pred_endpoint": "R"
+        },
+        "cert": true,
+        "est_wall_s": 1120.5
+      },
+      "B_first_live": {
+        "s1": [
+          "handoff_pos",
+          "c2_topology_lock_P",
+          13
+        ],
+        "s2": [
+          "handoff_pos",
+          "c2_topology_lock_R",
+          5
+        ],
+        "cert": true,
+        "status": "complete",
+        "wall_s": 1881.9538130760193
+      }
+    },
+    {
+      "cohort": "A",
+      "cid": "A__ext32_3390",
+      "ext_id": "ext32_3390",
+      "nat_cert": true,
+      "nat_ep": {
+        "F": "P",
+        "B": "R"
+      },
+      "n_F": 28,
+      "n_B": 30,
+      "nat_wall_s": 4257.433059930801,
+      "F_first_v1": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_P",
+          "trigger_frame_idx": 9,
+          "pred_endpoint": "P"
+        },
+        "s2": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "R"
+        },
+        "cert": true,
+        "est_wall_s": 1812.9
+      },
+      "F_first_v2": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_P",
+          "trigger_frame_idx": 9,
+          "pred_endpoint": "P"
+        },
+        "s2": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 5,
+          "pred_endpoint": "R"
+        },
+        "cert": true,
+        "est_wall_s": 1924.0
+      },
+      "F_first_live": {
+        "s1": [
+          "handoff_pos",
+          "c2_topology_lock_P",
+          10
+        ],
+        "s2": [
+          "handoff_pos",
+          "c2_topology_lock_R",
+          4
+        ],
+        "cert": true,
+        "status": "complete",
+        "wall_s": 2265.9089217185974
+      },
+      "B_first_v1": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "R"
+        },
+        "s2": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_P",
+          "trigger_frame_idx": 9,
+          "pred_endpoint": "P"
+        },
+        "cert": true,
+        "est_wall_s": 1812.9
+      },
+      "B_first_v2": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 5,
+          "pred_endpoint": "R"
+        },
+        "s2": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_P",
+          "trigger_frame_idx": 9,
+          "pred_endpoint": "P"
+        },
+        "cert": true,
+        "est_wall_s": 1924.0
+      },
+      "B_first_live": {
+        "s1": [
+          "handoff_pos",
+          "c2_topology_lock_R",
+          4
+        ],
+        "s2": [
+          "handoff_pos",
+          "c2_topology_lock_P",
+          10
+        ],
+        "cert": true,
+        "status": "complete",
+        "wall_s": 2278.8666441440582
+      }
+    },
+    {
+      "cohort": "A",
+      "cid": "A__ext32_3490",
+      "ext_id": "ext32_3490",
+      "nat_cert": true,
+      "nat_ep": {
+        "F": "P",
+        "B": "R"
+      },
+      "n_F": 22,
+      "n_B": 46,
+      "nat_wall_s": 4542.214943885803,
+      "F_first_v1": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_P",
+          "trigger_frame_idx": 7,
+          "pred_endpoint": "P"
+        },
+        "s2": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "R"
+        },
+        "cert": true,
+        "est_wall_s": 1523.8
+      },
+      "F_first_v2": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_P",
+          "trigger_frame_idx": 7,
+          "pred_endpoint": "P"
+        },
+        "s2": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 5,
+          "pred_endpoint": "R"
+        },
+        "cert": true,
+        "est_wall_s": 1631.6
+      },
+      "F_first_live": {
+        "s1": [
+          "handoff_pos",
+          "c2_topology_lock_P",
+          8
+        ],
+        "s2": [
+          "handoff_pos",
+          "c2_topology_lock_R",
+          4
+        ],
+        "cert": true,
+        "status": "complete",
+        "wall_s": 1794.8399512767792
+      },
+      "B_first_v1": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "R"
+        },
+        "s2": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_P",
+          "trigger_frame_idx": 7,
+          "pred_endpoint": "P"
+        },
+        "cert": true,
+        "est_wall_s": 1523.8
+      },
+      "B_first_v2": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 5,
+          "pred_endpoint": "R"
+        },
+        "s2": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_P",
+          "trigger_frame_idx": 7,
+          "pred_endpoint": "P"
+        },
+        "cert": true,
+        "est_wall_s": 1631.6
+      },
+      "B_first_live": {
+        "s1": [
+          "handoff_pos",
+          "c2_topology_lock_R",
+          4
+        ],
+        "s2": [
+          "handoff_pos",
+          "c2_topology_lock_P",
+          8
+        ],
+        "cert": true,
+        "status": "complete",
+        "wall_s": 1785.613704919815
+      }
+    },
+    {
+      "cohort": "A",
+      "cid": "A__ext32_3549",
+      "ext_id": "ext32_3549",
+      "nat_cert": true,
+      "nat_ep": {
+        "F": "P",
+        "B": "R"
+      },
+      "n_F": 37,
+      "n_B": 4,
+      "nat_wall_s": 4081.3988337516785,
+      "F_first_v1": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "R"
+        },
+        "s2": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "R"
+        },
+        "cert": true,
+        "est_wall_s": 5013.0
+      },
+      "F_first_v2": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_P",
+          "trigger_frame_idx": 9,
+          "pred_endpoint": "P"
+        },
+        "s2": {
+          "decision": "completed",
+          "reason": "irc_converged",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": null
+        },
+        "cert": true,
+        "est_wall_s": 2549.9
+      },
+      "F_first_live": {
+        "s1": [
+          "handoff_pos",
+          "c2_topology_lock_P",
+          10
+        ],
+        "s2": [
+          "completed",
+          "irc_converged",
+          4
+        ],
+        "cert": true,
+        "status": "complete",
+        "wall_s": 2476.2388439178467
+      },
+      "B_first_v1": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "R"
+        },
+        "s2": {
+          "decision": "abort_neg",
+          "reason": "same_basin_collision_R",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "R"
+        },
+        "cert": false,
+        "est_wall_s": 1504.8
+      },
+      "B_first_v2": {
+        "s1": {
+          "decision": "completed",
+          "reason": "irc_converged",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": null
+        },
+        "s2": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_P",
+          "trigger_frame_idx": 9,
+          "pred_endpoint": "P"
+        },
+        "cert": true,
+        "est_wall_s": 2549.9
+      },
+      "B_first_live": {
+        "s1": [
+          "completed",
+          "irc_converged",
+          4
+        ],
+        "s2": [
+          "handoff_pos",
+          "c2_topology_lock_P",
+          10
+        ],
+        "cert": true,
+        "status": "complete",
+        "wall_s": 2481.0199563503265
+      }
+    },
+    {
+      "cohort": "A",
+      "cid": "A__ext32_3592",
+      "ext_id": "ext32_3592",
+      "nat_cert": true,
+      "nat_ep": {
+        "F": "P",
+        "B": "R"
+      },
+      "n_F": 31,
+      "n_B": 54,
+      "nat_wall_s": 6740.750426530838,
+      "F_first_v1": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_P",
+          "trigger_frame_idx": 6,
+          "pred_endpoint": "P"
+        },
+        "s2": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "R"
+        },
+        "cert": true,
+        "est_wall_s": 2066.0
+      },
+      "F_first_v2": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_P",
+          "trigger_frame_idx": 6,
+          "pred_endpoint": "P"
+        },
+        "s2": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 5,
+          "pred_endpoint": "R"
+        },
+        "cert": true,
+        "est_wall_s": 2192.3
+      },
+      "F_first_live": {
+        "s1": [
+          "handoff_pos",
+          "c2_topology_lock_P",
+          7
+        ],
+        "s2": [
+          "handoff_pos",
+          "c2_topology_lock_R",
+          4
+        ],
+        "cert": true,
+        "status": "complete",
+        "wall_s": 3504.6294236183167
+      },
+      "B_first_v1": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "R"
+        },
+        "s2": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_P",
+          "trigger_frame_idx": 6,
+          "pred_endpoint": "P"
+        },
+        "cert": true,
+        "est_wall_s": 2066.0
+      },
+      "B_first_v2": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 5,
+          "pred_endpoint": "R"
+        },
+        "s2": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_P",
+          "trigger_frame_idx": 6,
+          "pred_endpoint": "P"
+        },
+        "cert": true,
+        "est_wall_s": 2192.3
+      },
+      "B_first_live": {
+        "s1": [
+          "handoff_pos",
+          "c2_topology_lock_R",
+          4
+        ],
+        "s2": [
+          "handoff_pos",
+          "c2_topology_lock_P",
+          7
+        ],
+        "cert": true,
+        "status": "complete",
+        "wall_s": 3780.097315788269
+      }
+    },
+    {
+      "cohort": "A",
+      "cid": "A__ext32_3901",
+      "ext_id": "ext32_3901",
+      "nat_cert": true,
+      "nat_ep": {
+        "F": "P",
+        "B": "R"
+      },
+      "n_F": 45,
+      "n_B": 19,
+      "nat_wall_s": 5670.271844863892,
+      "F_first_v1": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "R"
+        },
+        "s2": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "R"
+        },
+        "cert": true,
+        "est_wall_s": 5050.0
+      },
+      "F_first_v2": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_P",
+          "trigger_frame_idx": 13,
+          "pred_endpoint": "P"
+        },
+        "s2": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 18,
+          "pred_endpoint": "R"
+        },
+        "cert": true,
+        "est_wall_s": 3396.8
+      },
+      "F_first_live": {
+        "s1": [
+          "handoff_pos",
+          "c2_topology_lock_P",
+          14
+        ],
+        "s2": [
+          "handoff_pos",
+          "c2_topology_lock_R",
+          19
+        ],
+        "cert": true,
+        "status": "complete",
+        "wall_s": 3558.2431576251984
+      },
+      "B_first_v1": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "R"
+        },
+        "s2": {
+          "decision": "abort_neg",
+          "reason": "same_basin_collision_R",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "R"
+        },
+        "cert": false,
+        "est_wall_s": 1376.9
+      },
+      "B_first_v2": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 18,
+          "pred_endpoint": "R"
+        },
+        "s2": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_P",
+          "trigger_frame_idx": 13,
+          "pred_endpoint": "P"
+        },
+        "cert": true,
+        "est_wall_s": 3396.8
+      },
+      "B_first_live": {
+        "s1": [
+          "handoff_pos",
+          "c2_topology_lock_R",
+          19
+        ],
+        "s2": [
+          "handoff_pos",
+          "c2_topology_lock_P",
+          14
+        ],
+        "cert": true,
+        "status": "complete",
+        "wall_s": 3614.9384484291077
+      }
+    },
+    {
+      "cohort": "B",
+      "cid": "B__ext32_0004__pose_1_faceP_endo",
+      "ext_id": "ext32_0004",
+      "nat_cert": false,
+      "nat_ep": {
+        "F": null,
+        "B": null
+      },
+      "n_F": 15,
+      "n_B": 15,
+      "nat_wall_s": 1303.8700654506683,
+      "F_first_v1": {
+        "s1": {
+          "decision": "abort_neg",
+          "reason": "forbidden_bond_1_21",
+          "trigger_frame_idx": 2,
+          "pred_endpoint": null
+        },
+        "s2": null,
+        "cert": false,
+        "est_wall_s": 105.5
+      },
+      "F_first_v2": {
+        "s1": {
+          "decision": "abort_neg",
+          "reason": "forbidden_bond_1_21",
+          "trigger_frame_idx": 2,
+          "pred_endpoint": null
+        },
+        "s2": null,
+        "cert": false,
+        "est_wall_s": 105.5
+      },
+      "F_first_live": {
+        "s1": [
+          "abort_neg",
+          "forbidden_bond_1_21",
+          3
+        ],
+        "s2": null,
+        "cert": false,
+        "status": "early_aborted",
+        "wall_s": 89.0415096282959
+      },
+      "B_first_v1": {
+        "s1": {
+          "decision": "abort_neg",
+          "reason": "forbidden_bond_1_21",
+          "trigger_frame_idx": 2,
+          "pred_endpoint": null
+        },
+        "s2": null,
+        "cert": false,
+        "est_wall_s": 105.5
+      },
+      "B_first_v2": {
+        "s1": {
+          "decision": "abort_neg",
+          "reason": "forbidden_bond_1_21",
+          "trigger_frame_idx": 2,
+          "pred_endpoint": null
+        },
+        "s2": null,
+        "cert": false,
+        "est_wall_s": 105.5
+      },
+      "B_first_live": {
+        "s1": [
+          "abort_neg",
+          "forbidden_bond_1_21",
+          3
+        ],
+        "s2": null,
+        "cert": false,
+        "status": "early_aborted",
+        "wall_s": 91.05774545669556
+      }
+    },
+    {
+      "cohort": "B",
+      "cid": "B__ext32_0004__pose_2_faceM_exo",
+      "ext_id": "ext32_0004",
+      "nat_cert": true,
+      "nat_ep": {
+        "F": "P",
+        "B": "R"
+      },
+      "n_F": 82,
+      "n_B": 88,
+      "nat_wall_s": 7046.883581399918,
+      "F_first_v1": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "R"
+        },
+        "s2": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "R"
+        },
+        "cert": true,
+        "est_wall_s": 4302.6
+      },
+      "F_first_v2": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_P",
+          "trigger_frame_idx": 10,
+          "pred_endpoint": "P"
+        },
+        "s2": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 9,
+          "pred_endpoint": "R"
+        },
+        "cert": true,
+        "est_wall_s": 1556.4
+      },
+      "B_first_v1": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "R"
+        },
+        "s2": {
+          "decision": "abort_neg",
+          "reason": "same_basin_collision_R",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "R"
+        },
+        "cert": false,
+        "est_wall_s": 873.7
+      },
+      "B_first_v2": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 9,
+          "pred_endpoint": "R"
+        },
+        "s2": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_P",
+          "trigger_frame_idx": 10,
+          "pred_endpoint": "P"
+        },
+        "cert": true,
+        "est_wall_s": 1556.4
+      }
+    },
+    {
+      "cohort": "B",
+      "cid": "B__ext32_0027__pose_1_faceP_endo",
+      "ext_id": "ext32_0027",
+      "nat_cert": false,
+      "nat_ep": {
+        "F": null,
+        "B": "P"
+      },
+      "n_F": 4,
+      "n_B": 25,
+      "nat_wall_s": 2054.6027801036835,
+      "F_first_v1": {
+        "s1": {
+          "decision": "completed",
+          "reason": "irc_converged",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": null
+        },
+        "s2": null,
+        "cert": false,
+        "est_wall_s": 680.7
+      },
+      "F_first_v2": {
+        "s1": {
+          "decision": "completed",
+          "reason": "irc_converged",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": null
+        },
+        "s2": null,
+        "cert": false,
+        "est_wall_s": 680.7
+      },
+      "F_first_live": {
+        "s1": [
+          "completed",
+          "irc_converged",
+          4
+        ],
+        "s2": null,
+        "cert": false,
+        "status": "early_aborted",
+        "wall_s": 745.2860453128815
+      },
+      "B_first_v1": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_P",
+          "trigger_frame_idx": 8,
+          "pred_endpoint": "P"
+        },
+        "s2": {
+          "decision": "completed",
+          "reason": "irc_converged",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": null
+        },
+        "cert": false,
+        "est_wall_s": 1257.5
+      },
+      "B_first_v2": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_P",
+          "trigger_frame_idx": 8,
+          "pred_endpoint": "P"
+        },
+        "s2": {
+          "decision": "completed",
+          "reason": "irc_converged",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": null
+        },
+        "cert": false,
+        "est_wall_s": 1257.5
+      },
+      "B_first_live": {
+        "s1": [
+          "handoff_pos",
+          "c2_topology_lock_P",
+          9
+        ],
+        "s2": [
+          "completed",
+          "irc_converged",
+          4
+        ],
+        "cert": false,
+        "status": "complete",
+        "wall_s": 1404.0511739253998
+      }
+    },
+    {
+      "cohort": "B",
+      "cid": "B__ext32_0027__pose_2_faceM_exo",
+      "ext_id": "ext32_0027",
+      "nat_cert": false,
+      "nat_ep": {
+        "F": "P",
+        "B": "P"
+      },
+      "n_F": 58,
+      "n_B": 68,
+      "nat_wall_s": 6401.8831243515015,
+      "F_first_v1": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_P",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "P"
+        },
+        "s2": {
+          "decision": "abort_neg",
+          "reason": "same_basin_collision_P",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "P"
+        },
+        "cert": false,
+        "est_wall_s": 494.3
+      },
+      "F_first_v2": {
+        "s1": {
+          "decision": "completed",
+          "reason": "irc_converged",
+          "trigger_frame_idx": 57,
+          "pred_endpoint": null
+        },
+        "s2": {
+          "decision": "completed",
+          "reason": "irc_converged",
+          "trigger_frame_idx": 67,
+          "pred_endpoint": null
+        },
+        "cert": false,
+        "est_wall_s": 6401.9
+      },
+      "F_first_live": {
+        "s1": [
+          "completed",
+          "irc_converged",
+          58
+        ],
+        "s2": [
+          "completed",
+          "irc_converged",
+          68
+        ],
+        "cert": false,
+        "status": "complete",
+        "wall_s": 7055.257036209106
+      },
+      "B_first_v1": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_P",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "P"
+        },
+        "s2": {
+          "decision": "abort_neg",
+          "reason": "same_basin_collision_P",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "P"
+        },
+        "cert": false,
+        "est_wall_s": 508.3
+      },
+      "B_first_v2": {
+        "s1": {
+          "decision": "completed",
+          "reason": "irc_converged",
+          "trigger_frame_idx": 67,
+          "pred_endpoint": null
+        },
+        "s2": {
+          "decision": "completed",
+          "reason": "irc_converged",
+          "trigger_frame_idx": 57,
+          "pred_endpoint": null
+        },
+        "cert": false,
+        "est_wall_s": 6401.9
+      },
+      "B_first_live": {
+        "s1": [
+          "completed",
+          "irc_converged",
+          68
+        ],
+        "s2": [
+          "completed",
+          "irc_converged",
+          58
+        ],
+        "cert": false,
+        "status": "complete",
+        "wall_s": 6918.739094734192
+      }
+    },
+    {
+      "cohort": "B",
+      "cid": "B__ext32_0044__pose_0_faceP_exo",
+      "ext_id": "ext32_0044",
+      "nat_cert": false,
+      "nat_ep": {
+        "F": "P",
+        "B": null
+      },
+      "n_F": 32,
+      "n_B": 5,
+      "nat_wall_s": 3715.2674412727356,
+      "F_first_v1": {
+        "s1": {
+          "decision": "abort_neg",
+          "reason": "forbidden_bond_1_18",
+          "trigger_frame_idx": 2,
+          "pred_endpoint": null
+        },
+        "s2": null,
+        "cert": false,
+        "est_wall_s": 160.0
+      },
+      "F_first_v2": {
+        "s1": {
+          "decision": "abort_neg",
+          "reason": "forbidden_bond_1_18",
+          "trigger_frame_idx": 2,
+          "pred_endpoint": null
+        },
+        "s2": null,
+        "cert": false,
+        "est_wall_s": 160.0
+      },
+      "F_first_live": {
+        "s1": [
+          "abort_neg",
+          "forbidden_bond_1_18",
+          3
+        ],
+        "s2": null,
+        "cert": false,
+        "status": "early_aborted",
+        "wall_s": 151.13019347190857
+      },
+      "B_first_v1": {
+        "s1": {
+          "decision": "abort_neg",
+          "reason": "forbidden_bond_1_18",
+          "trigger_frame_idx": 2,
+          "pred_endpoint": null
+        },
+        "s2": null,
+        "cert": false,
+        "est_wall_s": 160.0
+      },
+      "B_first_v2": {
+        "s1": {
+          "decision": "abort_neg",
+          "reason": "forbidden_bond_1_18",
+          "trigger_frame_idx": 2,
+          "pred_endpoint": null
+        },
+        "s2": null,
+        "cert": false,
+        "est_wall_s": 160.0
+      },
+      "B_first_live": {
+        "s1": [
+          "abort_neg",
+          "forbidden_bond_1_18",
+          3
+        ],
+        "s2": null,
+        "cert": false,
+        "status": "early_aborted",
+        "wall_s": 173.07957696914673
+      }
+    },
+    {
+      "cohort": "B",
+      "cid": "B__ext32_0049__pose_0_faceP_exo",
+      "ext_id": "ext32_0049",
+      "nat_cert": false,
+      "nat_ep": {
+        "F": null,
+        "B": null
+      },
+      "n_F": 43,
+      "n_B": 6,
+      "nat_wall_s": 3436.6023864746094,
+      "F_first_v1": {
+        "s1": {
+          "decision": "abort_neg",
+          "reason": "forbidden_bond_4_12",
+          "trigger_frame_idx": 2,
+          "pred_endpoint": null
+        },
+        "s2": null,
+        "cert": false,
+        "est_wall_s": 154.1
+      },
+      "F_first_v2": {
+        "s1": {
+          "decision": "abort_neg",
+          "reason": "forbidden_bond_4_12",
+          "trigger_frame_idx": 2,
+          "pred_endpoint": null
+        },
+        "s2": null,
+        "cert": false,
+        "est_wall_s": 154.1
+      },
+      "B_first_v1": {
+        "s1": {
+          "decision": "abort_neg",
+          "reason": "forbidden_bond_4_12",
+          "trigger_frame_idx": 2,
+          "pred_endpoint": null
+        },
+        "s2": null,
+        "cert": false,
+        "est_wall_s": 154.1
+      },
+      "B_first_v2": {
+        "s1": {
+          "decision": "abort_neg",
+          "reason": "forbidden_bond_4_12",
+          "trigger_frame_idx": 2,
+          "pred_endpoint": null
+        },
+        "s2": null,
+        "cert": false,
+        "est_wall_s": 154.1
+      }
+    },
+    {
+      "cohort": "B",
+      "cid": "B__ext32_0167__pose_0_faceP_exo",
+      "ext_id": "ext32_0167",
+      "nat_cert": false,
+      "nat_ep": {
+        "F": null,
+        "B": null
+      },
+      "n_F": 6,
+      "n_B": 6,
+      "nat_wall_s": 1407.4959785938263,
+      "F_first_v1": {
+        "s1": {
+          "decision": "abort_neg",
+          "reason": "forbidden_bond_8_11",
+          "trigger_frame_idx": 2,
+          "pred_endpoint": null
+        },
+        "s2": null,
+        "cert": false,
+        "est_wall_s": 240.7
+      },
+      "F_first_v2": {
+        "s1": {
+          "decision": "abort_neg",
+          "reason": "forbidden_bond_8_11",
+          "trigger_frame_idx": 2,
+          "pred_endpoint": null
+        },
+        "s2": null,
+        "cert": false,
+        "est_wall_s": 240.7
+      },
+      "F_first_live": {
+        "s1": [
+          "abort_neg",
+          "forbidden_bond_8_11",
+          3
+        ],
+        "s2": null,
+        "cert": false,
+        "status": "early_aborted",
+        "wall_s": 187.1237232685089
+      },
+      "B_first_v1": {
+        "s1": {
+          "decision": "abort_neg",
+          "reason": "forbidden_bond_8_11",
+          "trigger_frame_idx": 2,
+          "pred_endpoint": null
+        },
+        "s2": null,
+        "cert": false,
+        "est_wall_s": 240.7
+      },
+      "B_first_v2": {
+        "s1": {
+          "decision": "abort_neg",
+          "reason": "forbidden_bond_8_11",
+          "trigger_frame_idx": 2,
+          "pred_endpoint": null
+        },
+        "s2": null,
+        "cert": false,
+        "est_wall_s": 240.7
+      },
+      "B_first_live": {
+        "s1": [
+          "abort_neg",
+          "forbidden_bond_8_11",
+          3
+        ],
+        "s2": null,
+        "cert": false,
+        "status": "early_aborted",
+        "wall_s": 184.09597158432007
+      }
+    },
+    {
+      "cohort": "B",
+      "cid": "B__ext32_0167__pose_3_faceM_endo",
+      "ext_id": "ext32_0167",
+      "nat_cert": false,
+      "nat_ep": {
+        "F": null,
+        "B": null
+      },
+      "n_F": 7,
+      "n_B": 35,
+      "nat_wall_s": 3550.1818273067474,
+      "F_first_v1": {
+        "s1": {
+          "decision": "abort_neg",
+          "reason": "forbidden_bond_7_11",
+          "trigger_frame_idx": 2,
+          "pred_endpoint": null
+        },
+        "s2": null,
+        "cert": false,
+        "est_wall_s": 204.4
+      },
+      "F_first_v2": {
+        "s1": {
+          "decision": "abort_neg",
+          "reason": "forbidden_bond_7_11",
+          "trigger_frame_idx": 2,
+          "pred_endpoint": null
+        },
+        "s2": null,
+        "cert": false,
+        "est_wall_s": 204.4
+      },
+      "F_first_live": {
+        "s1": [
+          "abort_neg",
+          "forbidden_bond_7_11",
+          3
+        ],
+        "s2": null,
+        "cert": false,
+        "status": "early_aborted",
+        "wall_s": 204.09879064559937
+      },
+      "B_first_v1": {
+        "s1": {
+          "decision": "completed",
+          "reason": "irc_converged",
+          "trigger_frame_idx": 34,
+          "pred_endpoint": null
+        },
+        "s2": null,
+        "cert": false,
+        "est_wall_s": 2851.4
+      },
+      "B_first_v2": {
+        "s1": {
+          "decision": "completed",
+          "reason": "irc_converged",
+          "trigger_frame_idx": 34,
+          "pred_endpoint": null
+        },
+        "s2": null,
+        "cert": false,
+        "est_wall_s": 2851.4
+      },
+      "B_first_live": {
+        "s1": [
+          "completed",
+          "irc_converged",
+          35
+        ],
+        "s2": null,
+        "cert": false,
+        "status": "early_aborted",
+        "wall_s": 2685.5664234161377
+      }
+    },
+    {
+      "cohort": "B",
+      "cid": "B__ext32_0199__pose_3_faceM_endo",
+      "ext_id": "ext32_0199",
+      "nat_cert": false,
+      "nat_ep": {
+        "F": null,
+        "B": null
+      },
+      "n_F": 57,
+      "n_B": 31,
+      "nat_wall_s": 7353.148462295532,
+      "F_first_v1": {
+        "s1": {
+          "decision": "abort_neg",
+          "reason": "forbidden_bond_4_6",
+          "trigger_frame_idx": 2,
+          "pred_endpoint": null
+        },
+        "s2": null,
+        "cert": false,
+        "est_wall_s": 209.5
+      },
+      "F_first_v2": {
+        "s1": {
+          "decision": "abort_neg",
+          "reason": "forbidden_bond_4_6",
+          "trigger_frame_idx": 2,
+          "pred_endpoint": null
+        },
+        "s2": null,
+        "cert": false,
+        "est_wall_s": 209.5
+      },
+      "F_first_live": {
+        "s1": [
+          "abort_neg",
+          "forbidden_bond_4_6",
+          3
+        ],
+        "s2": null,
+        "cert": false,
+        "status": "early_aborted",
+        "wall_s": 191.10808300971985
+      },
+      "B_first_v1": {
+        "s1": {
+          "decision": "abort_neg",
+          "reason": "forbidden_bond_4_6",
+          "trigger_frame_idx": 2,
+          "pred_endpoint": null
+        },
+        "s2": null,
+        "cert": false,
+        "est_wall_s": 209.5
+      },
+      "B_first_v2": {
+        "s1": {
+          "decision": "abort_neg",
+          "reason": "forbidden_bond_4_6",
+          "trigger_frame_idx": 2,
+          "pred_endpoint": null
+        },
+        "s2": null,
+        "cert": false,
+        "est_wall_s": 209.5
+      },
+      "B_first_live": {
+        "s1": [
+          "abort_neg",
+          "forbidden_bond_4_6",
+          3
+        ],
+        "s2": null,
+        "cert": false,
+        "status": "early_aborted",
+        "wall_s": 190.1013216972351
+      }
+    },
+    {
+      "cohort": "B",
+      "cid": "B__ext32_0233__pose_2_faceM_exo",
+      "ext_id": "ext32_0233",
+      "nat_cert": false,
+      "nat_ep": {
+        "F": null,
+        "B": "P"
+      },
+      "n_F": 5,
+      "n_B": 31,
+      "nat_wall_s": 3050.0156104564667,
+      "F_first_v1": {
+        "s1": {
+          "decision": "completed",
+          "reason": "irc_converged",
+          "trigger_frame_idx": 4,
+          "pred_endpoint": null
+        },
+        "s2": null,
+        "cert": false,
+        "est_wall_s": 970.3
+      },
+      "F_first_v2": {
+        "s1": {
+          "decision": "completed",
+          "reason": "irc_converged",
+          "trigger_frame_idx": 4,
+          "pred_endpoint": null
+        },
+        "s2": null,
+        "cert": false,
+        "est_wall_s": 970.3
+      },
+      "F_first_live": {
+        "s1": [
+          "completed",
+          "irc_converged",
+          5
+        ],
+        "s2": null,
+        "cert": false,
+        "status": "early_aborted",
+        "wall_s": 1034.9360485076904
+      },
+      "B_first_v1": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_P",
+          "trigger_frame_idx": 8,
+          "pred_endpoint": "P"
+        },
+        "s2": {
+          "decision": "completed",
+          "reason": "irc_converged",
+          "trigger_frame_idx": 4,
+          "pred_endpoint": null
+        },
+        "cert": false,
+        "est_wall_s": 1713.3
+      },
+      "B_first_v2": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_P",
+          "trigger_frame_idx": 8,
+          "pred_endpoint": "P"
+        },
+        "s2": {
+          "decision": "completed",
+          "reason": "irc_converged",
+          "trigger_frame_idx": 4,
+          "pred_endpoint": null
+        },
+        "cert": false,
+        "est_wall_s": 1713.3
+      },
+      "B_first_live": {
+        "s1": [
+          "handoff_pos",
+          "c2_topology_lock_P",
+          9
+        ],
+        "s2": [
+          "completed",
+          "irc_converged",
+          5
+        ],
+        "cert": false,
+        "status": "complete",
+        "wall_s": 1819.4496467113495
+      }
+    },
+    {
+      "cohort": "B",
+      "cid": "B__ext32_0271__pose_1_faceP_endo",
+      "ext_id": "ext32_0271",
+      "nat_cert": true,
+      "nat_ep": {
+        "F": "R",
+        "B": "P"
+      },
+      "n_F": 62,
+      "n_B": 69,
+      "nat_wall_s": 11347.677383184433,
+      "F_first_v1": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "R"
+        },
+        "s2": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_P",
+          "trigger_frame_idx": 20,
+          "pred_endpoint": "P"
+        },
+        "cert": true,
+        "est_wall_s": 3536.1
+      },
+      "F_first_v2": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 7,
+          "pred_endpoint": "R"
+        },
+        "s2": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_P",
+          "trigger_frame_idx": 20,
+          "pred_endpoint": "P"
+        },
+        "cert": true,
+        "est_wall_s": 3830.9
+      },
+      "F_first_live": {
+        "s1": [
+          "handoff_pos",
+          "c2_topology_lock_R",
+          8
+        ],
+        "s2": [
+          "handoff_pos",
+          "c2_topology_lock_P",
+          21
+        ],
+        "cert": true,
+        "status": "complete",
+        "wall_s": 4596.958709716797
+      },
+      "B_first_v1": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_P",
+          "trigger_frame_idx": 20,
+          "pred_endpoint": "P"
+        },
+        "s2": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "R"
+        },
+        "cert": true,
+        "est_wall_s": 3536.1
+      },
+      "B_first_v2": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_P",
+          "trigger_frame_idx": 20,
+          "pred_endpoint": "P"
+        },
+        "s2": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 7,
+          "pred_endpoint": "R"
+        },
+        "cert": true,
+        "est_wall_s": 3830.9
+      },
+      "B_first_live": {
+        "s1": [
+          "handoff_pos",
+          "c2_topology_lock_P",
+          21
+        ],
+        "s2": [
+          "handoff_pos",
+          "c2_topology_lock_R",
+          8
+        ],
+        "cert": true,
+        "status": "complete",
+        "wall_s": 4881.976700782776
+      }
+    },
+    {
+      "cohort": "B",
+      "cid": "B__ext32_0287__pose_1_faceP_endo",
+      "ext_id": "ext32_0287",
+      "nat_cert": false,
+      "nat_ep": {
+        "F": null,
+        "B": null
+      },
+      "n_F": 11,
+      "n_B": 9,
+      "nat_wall_s": 2534.2297275066376,
+      "F_first_v1": {
+        "s1": {
+          "decision": "abort_neg",
+          "reason": "forbidden_bond_9_13",
+          "trigger_frame_idx": 2,
+          "pred_endpoint": null
+        },
+        "s2": null,
+        "cert": false,
+        "est_wall_s": 192.8
+      },
+      "F_first_v2": {
+        "s1": {
+          "decision": "abort_neg",
+          "reason": "forbidden_bond_9_13",
+          "trigger_frame_idx": 2,
+          "pred_endpoint": null
+        },
+        "s2": null,
+        "cert": false,
+        "est_wall_s": 192.8
+      },
+      "F_first_live": {
+        "s1": [
+          "abort_neg",
+          "forbidden_bond_9_13",
+          3
+        ],
+        "s2": null,
+        "cert": false,
+        "status": "early_aborted",
+        "wall_s": 205.0938582420349
+      },
+      "B_first_v1": {
+        "s1": {
+          "decision": "abort_neg",
+          "reason": "forbidden_bond_9_13",
+          "trigger_frame_idx": 2,
+          "pred_endpoint": null
+        },
+        "s2": null,
+        "cert": false,
+        "est_wall_s": 192.8
+      },
+      "B_first_v2": {
+        "s1": {
+          "decision": "abort_neg",
+          "reason": "forbidden_bond_9_13",
+          "trigger_frame_idx": 2,
+          "pred_endpoint": null
+        },
+        "s2": null,
+        "cert": false,
+        "est_wall_s": 192.8
+      },
+      "B_first_live": {
+        "s1": [
+          "abort_neg",
+          "forbidden_bond_9_13",
+          3
+        ],
+        "s2": null,
+        "cert": false,
+        "status": "early_aborted",
+        "wall_s": 207.10087060928345
+      }
+    },
+    {
+      "cohort": "B",
+      "cid": "B__ext32_0314__pose_0_faceP_exo",
+      "ext_id": "ext32_0314",
+      "nat_cert": false,
+      "nat_ep": {
+        "F": "P",
+        "B": "P"
+      },
+      "n_F": 5,
+      "n_B": 4,
+      "nat_wall_s": 1491.9038181304932,
+      "F_first_v1": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_P",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "P"
+        },
+        "s2": {
+          "decision": "abort_neg",
+          "reason": "same_basin_collision_P",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "P"
+        },
+        "cert": false,
+        "est_wall_s": 1071.7
+      },
+      "F_first_v2": {
+        "s1": {
+          "decision": "completed",
+          "reason": "irc_converged",
+          "trigger_frame_idx": 4,
+          "pred_endpoint": null
+        },
+        "s2": {
+          "decision": "completed",
+          "reason": "irc_converged",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": null
+        },
+        "cert": false,
+        "est_wall_s": 1491.9
+      },
+      "F_first_live": {
+        "s1": [
+          "completed",
+          "irc_converged",
+          5
+        ],
+        "s2": [
+          "completed",
+          "irc_converged",
+          4
+        ],
+        "cert": false,
+        "status": "complete",
+        "wall_s": 1417.6632878780365
+      },
+      "B_first_v1": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_P",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "P"
+        },
+        "s2": {
+          "decision": "abort_neg",
+          "reason": "same_basin_collision_P",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "P"
+        },
+        "cert": false,
+        "est_wall_s": 984.8
+      },
+      "B_first_v2": {
+        "s1": {
+          "decision": "completed",
+          "reason": "irc_converged",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": null
+        },
+        "s2": {
+          "decision": "completed",
+          "reason": "irc_converged",
+          "trigger_frame_idx": 4,
+          "pred_endpoint": null
+        },
+        "cert": false,
+        "est_wall_s": 1491.9
+      },
+      "B_first_live": {
+        "s1": [
+          "completed",
+          "irc_converged",
+          4
+        ],
+        "s2": [
+          "completed",
+          "irc_converged",
+          5
+        ],
+        "cert": false,
+        "status": "complete",
+        "wall_s": 1413.5137691497803
+      }
+    },
+    {
+      "cohort": "B",
+      "cid": "B__ext32_0314__pose_3_faceM_endo",
+      "ext_id": "ext32_0314",
+      "nat_cert": false,
+      "nat_ep": {
+        "F": null,
+        "B": null
+      },
+      "n_F": 6,
+      "n_B": 7,
+      "nat_wall_s": 3132.0337483882904,
+      "F_first_v1": {
+        "s1": {
+          "decision": "completed",
+          "reason": "irc_converged",
+          "trigger_frame_idx": 5,
+          "pred_endpoint": null
+        },
+        "s2": null,
+        "cert": false,
+        "est_wall_s": 1887.7
+      },
+      "F_first_v2": {
+        "s1": {
+          "decision": "completed",
+          "reason": "irc_converged",
+          "trigger_frame_idx": 5,
+          "pred_endpoint": null
+        },
+        "s2": null,
+        "cert": false,
+        "est_wall_s": 1887.7
+      },
+      "F_first_live": {
+        "s1": [
+          "completed",
+          "irc_converged",
+          6
+        ],
+        "s2": null,
+        "cert": false,
+        "status": "early_aborted",
+        "wall_s": 2004.4793817996979
+      },
+      "B_first_v1": {
+        "s1": {
+          "decision": "completed",
+          "reason": "irc_converged",
+          "trigger_frame_idx": 6,
+          "pred_endpoint": null
+        },
+        "s2": null,
+        "cert": false,
+        "est_wall_s": 1244.3
+      },
+      "B_first_v2": {
+        "s1": {
+          "decision": "completed",
+          "reason": "irc_converged",
+          "trigger_frame_idx": 6,
+          "pred_endpoint": null
+        },
+        "s2": null,
+        "cert": false,
+        "est_wall_s": 1244.3
+      },
+      "B_first_live": {
+        "s1": [
+          "completed",
+          "irc_converged",
+          7
+        ],
+        "s2": null,
+        "cert": false,
+        "status": "early_aborted",
+        "wall_s": 1289.0994033813477
+      }
+    },
+    {
+      "cohort": "B",
+      "cid": "B__ext32_0379__pose_0_faceP_exo",
+      "ext_id": "ext32_0379",
+      "nat_cert": false,
+      "nat_ep": {
+        "F": "P",
+        "B": null
+      },
+      "n_F": 5,
+      "n_B": 95,
+      "nat_wall_s": 9181.383916139603,
+      "F_first_v1": {
+        "s1": {
+          "decision": "completed",
+          "reason": "irc_converged",
+          "trigger_frame_idx": 4,
+          "pred_endpoint": null
+        },
+        "s2": {
+          "decision": "abort_neg",
+          "reason": "forbidden_bond_4_18",
+          "trigger_frame_idx": 68,
+          "pred_endpoint": null
+        },
+        "cert": false,
+        "est_wall_s": 6645.3
+      },
+      "F_first_v2": {
+        "s1": {
+          "decision": "completed",
+          "reason": "irc_converged",
+          "trigger_frame_idx": 4,
+          "pred_endpoint": null
+        },
+        "s2": {
+          "decision": "abort_neg",
+          "reason": "forbidden_bond_4_18",
+          "trigger_frame_idx": 68,
+          "pred_endpoint": null
+        },
+        "cert": false,
+        "est_wall_s": 6645.3
+      },
+      "F_first_live": {
+        "s1": [
+          "completed",
+          "irc_converged",
+          5
+        ],
+        "s2": [
+          "abort_neg",
+          "forbidden_bond_4_18",
+          69
+        ],
+        "cert": false,
+        "status": "early_aborted",
+        "wall_s": 6606.671222925186
+      },
+      "B_first_v1": {
+        "s1": {
+          "decision": "abort_neg",
+          "reason": "forbidden_bond_4_18",
+          "trigger_frame_idx": 68,
+          "pred_endpoint": null
+        },
+        "s2": null,
+        "cert": false,
+        "est_wall_s": 4854.0
+      },
+      "B_first_v2": {
+        "s1": {
+          "decision": "abort_neg",
+          "reason": "forbidden_bond_4_18",
+          "trigger_frame_idx": 68,
+          "pred_endpoint": null
+        },
+        "s2": null,
+        "cert": false,
+        "est_wall_s": 4854.0
+      },
+      "B_first_live": {
+        "s1": [
+          "abort_neg",
+          "forbidden_bond_4_18",
+          69
+        ],
+        "s2": null,
+        "cert": false,
+        "status": "early_aborted",
+        "wall_s": 4723.493970155716
+      }
+    },
+    {
+      "cohort": "B",
+      "cid": "B__ext32_0450__pose_1_faceP_endo",
+      "ext_id": "ext32_0450",
+      "nat_cert": false,
+      "nat_ep": {
+        "F": null,
+        "B": null
+      },
+      "n_F": 39,
+      "n_B": 63,
+      "nat_wall_s": 9014.58742570877,
+      "F_first_v1": {
+        "s1": {
+          "decision": "abort_neg",
+          "reason": "forbidden_bond_16_17",
+          "trigger_frame_idx": 2,
+          "pred_endpoint": null
+        },
+        "s2": null,
+        "cert": false,
+        "est_wall_s": 226.0
+      },
+      "F_first_v2": {
+        "s1": {
+          "decision": "abort_neg",
+          "reason": "forbidden_bond_16_17",
+          "trigger_frame_idx": 2,
+          "pred_endpoint": null
+        },
+        "s2": null,
+        "cert": false,
+        "est_wall_s": 226.0
+      },
+      "B_first_v1": {
+        "s1": {
+          "decision": "abort_neg",
+          "reason": "forbidden_bond_14_31",
+          "trigger_frame_idx": 2,
+          "pred_endpoint": null
+        },
+        "s2": null,
+        "cert": false,
+        "est_wall_s": 226.0
+      },
+      "B_first_v2": {
+        "s1": {
+          "decision": "abort_neg",
+          "reason": "forbidden_bond_14_31",
+          "trigger_frame_idx": 2,
+          "pred_endpoint": null
+        },
+        "s2": null,
+        "cert": false,
+        "est_wall_s": 226.0
+      }
+    },
+    {
+      "cohort": "B",
+      "cid": "B__ext32_0450__pose_2_faceM_exo",
+      "ext_id": "ext32_0450",
+      "nat_cert": false,
+      "nat_ep": {
+        "F": null,
+        "B": "R"
+      },
+      "n_F": 49,
+      "n_B": 28,
+      "nat_wall_s": 6917.343589782715,
+      "F_first_v1": {
+        "s1": {
+          "decision": "abort_neg",
+          "reason": "forbidden_bond_3_20",
+          "trigger_frame_idx": 2,
+          "pred_endpoint": null
+        },
+        "s2": null,
+        "cert": false,
+        "est_wall_s": 228.0
+      },
+      "F_first_v2": {
+        "s1": {
+          "decision": "abort_neg",
+          "reason": "forbidden_bond_3_20",
+          "trigger_frame_idx": 2,
+          "pred_endpoint": null
+        },
+        "s2": null,
+        "cert": false,
+        "est_wall_s": 228.0
+      },
+      "B_first_v1": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 7,
+          "pred_endpoint": "R"
+        },
+        "s2": {
+          "decision": "abort_neg",
+          "reason": "forbidden_bond_3_20",
+          "trigger_frame_idx": 2,
+          "pred_endpoint": null
+        },
+        "cert": false,
+        "est_wall_s": 1530.3
+      },
+      "B_first_v2": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 7,
+          "pred_endpoint": "R"
+        },
+        "s2": {
+          "decision": "abort_neg",
+          "reason": "forbidden_bond_3_20",
+          "trigger_frame_idx": 2,
+          "pred_endpoint": null
+        },
+        "cert": false,
+        "est_wall_s": 1530.3
+      }
+    },
+    {
+      "cohort": "B",
+      "cid": "B__ext32_0465__pose_0_faceP_exo",
+      "ext_id": "ext32_0465",
+      "nat_cert": false,
+      "nat_ep": {
+        "F": "P",
+        "B": "P"
+      },
+      "n_F": 10,
+      "n_B": 11,
+      "nat_wall_s": 2637.434374809265,
+      "F_first_v1": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_P",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "P"
+        },
+        "s2": {
+          "decision": "abort_neg",
+          "reason": "same_basin_collision_P",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "P"
+        },
+        "cert": false,
+        "est_wall_s": 1109.2
+      },
+      "F_first_v2": {
+        "s1": {
+          "decision": "completed",
+          "reason": "irc_converged",
+          "trigger_frame_idx": 9,
+          "pred_endpoint": null
+        },
+        "s2": {
+          "decision": "completed",
+          "reason": "irc_converged",
+          "trigger_frame_idx": 10,
+          "pred_endpoint": null
+        },
+        "cert": false,
+        "est_wall_s": 2637.4
+      },
+      "F_first_live": {
+        "s1": [
+          "completed",
+          "irc_converged",
+          10
+        ],
+        "s2": [
+          "completed",
+          "irc_converged",
+          11
+        ],
+        "cert": false,
+        "status": "complete",
+        "wall_s": 2765.959668159485
+      },
+      "B_first_v1": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_P",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "P"
+        },
+        "s2": {
+          "decision": "abort_neg",
+          "reason": "same_basin_collision_P",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "P"
+        },
+        "cert": false,
+        "est_wall_s": 1130.1
+      },
+      "B_first_v2": {
+        "s1": {
+          "decision": "completed",
+          "reason": "irc_converged",
+          "trigger_frame_idx": 10,
+          "pred_endpoint": null
+        },
+        "s2": {
+          "decision": "completed",
+          "reason": "irc_converged",
+          "trigger_frame_idx": 9,
+          "pred_endpoint": null
+        },
+        "cert": false,
+        "est_wall_s": 2637.4
+      },
+      "B_first_live": {
+        "s1": [
+          "completed",
+          "irc_converged",
+          11
+        ],
+        "s2": [
+          "completed",
+          "irc_converged",
+          10
+        ],
+        "cert": false,
+        "status": "complete",
+        "wall_s": 2715.7545342445374
+      }
+    },
+    {
+      "cohort": "B",
+      "cid": "B__ext32_3284__pose_0_faceP_exo",
+      "ext_id": "ext32_3284",
+      "nat_cert": false,
+      "nat_ep": {
+        "F": "P",
+        "B": null
+      },
+      "n_F": 100,
+      "n_B": 100,
+      "nat_wall_s": 10542.56585264206,
+      "F_first_v1": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_P",
+          "trigger_frame_idx": 69,
+          "pred_endpoint": "P"
+        },
+        "s2": {
+          "decision": "abort_neg",
+          "reason": "forbidden_bond_8_19",
+          "trigger_frame_idx": 82,
+          "pred_endpoint": null
+        },
+        "cert": false,
+        "est_wall_s": 7001.5
+      },
+      "F_first_v2": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_P",
+          "trigger_frame_idx": 69,
+          "pred_endpoint": "P"
+        },
+        "s2": {
+          "decision": "abort_neg",
+          "reason": "forbidden_bond_8_19",
+          "trigger_frame_idx": 82,
+          "pred_endpoint": null
+        },
+        "cert": false,
+        "est_wall_s": 7001.5
+      },
+      "F_first_live": {
+        "s1": [
+          "handoff_pos",
+          "c2_topology_lock_P",
+          70
+        ],
+        "s2": [
+          "abort_neg",
+          "forbidden_bond_8_19",
+          83
+        ],
+        "cert": false,
+        "status": "early_aborted",
+        "wall_s": 6308.590472698212
+      },
+      "B_first_v1": {
+        "s1": {
+          "decision": "abort_neg",
+          "reason": "forbidden_bond_8_19",
+          "trigger_frame_idx": 82,
+          "pred_endpoint": null
+        },
+        "s2": null,
+        "cert": false,
+        "est_wall_s": 3654.2
+      },
+      "B_first_v2": {
+        "s1": {
+          "decision": "abort_neg",
+          "reason": "forbidden_bond_8_19",
+          "trigger_frame_idx": 82,
+          "pred_endpoint": null
+        },
+        "s2": null,
+        "cert": false,
+        "est_wall_s": 3654.2
+      },
+      "B_first_live": {
+        "s1": [
+          "abort_neg",
+          "forbidden_bond_8_19",
+          83
+        ],
+        "s2": null,
+        "cert": false,
+        "status": "early_aborted",
+        "wall_s": 3146.9811646938324
+      }
+    },
+    {
+      "cohort": "B",
+      "cid": "B__ext32_3284__pose_1_faceP_endo",
+      "ext_id": "ext32_3284",
+      "nat_cert": false,
+      "nat_ep": {
+        "F": "P",
+        "B": "P"
+      },
+      "n_F": 68,
+      "n_B": 100,
+      "nat_wall_s": 7778.988518953323,
+      "F_first_v1": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_P",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "P"
+        },
+        "s2": {
+          "decision": "abort_neg",
+          "reason": "same_basin_collision_P",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "P"
+        },
+        "cert": false,
+        "est_wall_s": 455.2
+      },
+      "F_first_v2": {
+        "s1": {
+          "decision": "completed",
+          "reason": "irc_converged",
+          "trigger_frame_idx": 67,
+          "pred_endpoint": null
+        },
+        "s2": {
+          "decision": "completed",
+          "reason": "irc_converged",
+          "trigger_frame_idx": 99,
+          "pred_endpoint": null
+        },
+        "cert": false,
+        "est_wall_s": 7779.0
+      },
+      "B_first_v1": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_P",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "P"
+        },
+        "s2": {
+          "decision": "abort_neg",
+          "reason": "same_basin_collision_P",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "P"
+        },
+        "cert": false,
+        "est_wall_s": 472.5
+      },
+      "B_first_v2": {
+        "s1": {
+          "decision": "completed",
+          "reason": "irc_converged",
+          "trigger_frame_idx": 99,
+          "pred_endpoint": null
+        },
+        "s2": {
+          "decision": "completed",
+          "reason": "irc_converged",
+          "trigger_frame_idx": 67,
+          "pred_endpoint": null
+        },
+        "cert": false,
+        "est_wall_s": 7779.0
+      }
+    },
+    {
+      "cohort": "B",
+      "cid": "B__ext32_3390__pose_0_faceP_exo",
+      "ext_id": "ext32_3390",
+      "nat_cert": true,
+      "nat_ep": {
+        "F": "P",
+        "B": "R"
+      },
+      "n_F": 34,
+      "n_B": 29,
+      "nat_wall_s": 5429.583979129791,
+      "F_first_v1": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_P",
+          "trigger_frame_idx": 12,
+          "pred_endpoint": "P"
+        },
+        "s2": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "R"
+        },
+        "cert": true,
+        "est_wall_s": 2017.9
+      },
+      "F_first_v2": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_P",
+          "trigger_frame_idx": 12,
+          "pred_endpoint": "P"
+        },
+        "s2": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 5,
+          "pred_endpoint": "R"
+        },
+        "cert": true,
+        "est_wall_s": 2166.2
+      },
+      "F_first_live": {
+        "s1": [
+          "handoff_pos",
+          "c2_topology_lock_P",
+          13
+        ],
+        "s2": [
+          "handoff_pos",
+          "c2_topology_lock_R",
+          4
+        ],
+        "cert": true,
+        "status": "complete",
+        "wall_s": 1983.2350814342499
+      },
+      "B_first_v1": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 3,
+          "pred_endpoint": "R"
+        },
+        "s2": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_P",
+          "trigger_frame_idx": 12,
+          "pred_endpoint": "P"
+        },
+        "cert": true,
+        "est_wall_s": 2017.9
+      },
+      "B_first_v2": {
+        "s1": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_R",
+          "trigger_frame_idx": 5,
+          "pred_endpoint": "R"
+        },
+        "s2": {
+          "decision": "handoff_pos",
+          "reason": "c2_topology_lock_P",
+          "trigger_frame_idx": 12,
+          "pred_endpoint": "P"
+        },
+        "cert": true,
+        "est_wall_s": 2166.2
+      },
+      "B_first_live": {
+        "s1": [
+          "handoff_pos",
+          "c2_topology_lock_R",
+          4
+        ],
+        "s2": [
+          "handoff_pos",
+          "c2_topology_lock_P",
+          13
+        ],
+        "cert": true,
+        "status": "complete",
+        "wall_s": 1956.451515674591
+      }
+    },
+    {
+      "cohort": "B",
+      "cid": "B__ext32_3490__pose_2_faceM_exo",
+      "ext_id": "ext32_3490",
+      "nat_cert": false,
+      "nat_ep": {
+        "F": "R",
+        "B": "R"
+      },
+      "n_F": 2,
+      "n_B": 2,
+      "nat_wall_s": 1271.193188905716,
+      "F_first_v1": {
+        "s1": {
+          "decision": "completed",
+          "reason": "irc_converged",
+          "trigger_frame_idx": 1,
+          "pred_endpoint": null
+        },
+        "s2": {
+          "decision": "completed",
+          "reason": "irc_converged",
+          "trigger_frame_idx": 1,
+          "pred_endpoint": null
+        },
+        "cert": false,
+        "est_wall_s": 1271.2
+      },
+      "F_first_v2": {
+        "s1": {
+          "decision": "completed",
+          "reason": "irc_converged",
+          "trigger_frame_idx": 1,
+          "pred_endpoint": null
+        },
+        "s2": {
+          "decision": "completed",
+          "reason": "irc_converged",
+          "trigger_frame_idx": 1,
+          "pred_endpoint": null
+        },
+        "cert": false,
+        "est_wall_s": 1271.2
+      },
+      "B_first_v1": {
+        "s1": {
+          "decision": "completed",
+          "reason": "irc_converged",
+          "trigger_frame_idx": 1,
+          "pred_endpoint": null
+        },
+        "s2": {
+          "decision": "completed",
+          "reason": "irc_converged",
+          "trigger_frame_idx": 1,
+          "pred_endpoint": null
+        },
+        "cert": false,
+        "est_wall_s": 1271.2
+      },
+      "B_first_v2": {
+        "s1": {
+          "decision": "completed",
+          "reason": "irc_converged",
+          "trigger_frame_idx": 1,
+          "pred_endpoint": null
+        },
+        "s2": {
+          "decision": "completed",
+          "reason": "irc_converged",
+          "trigger_frame_idx": 1,
+          "pred_endpoint": null
+        },
+        "cert": false,
+        "est_wall_s": 1271.2
+      }
+    }
+  ]
+}

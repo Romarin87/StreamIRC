@@ -1,0 +1,183 @@
+{
+  "t1x015_stab": {
+    "mref": {
+      "ok": true,
+      "stable": true,
+      "e_eh": -208.817499389459
+    },
+    "m5": {
+      "ok": true,
+      "stable": true,
+      "e_eh": -208.742923899604
+    }
+  },
+  "t1x015_k5_arms": [
+    {
+      "arm": "copt",
+      "ok": true,
+      "n_cycles": 39,
+      "bmat_rebuilds": 0,
+      "e_first": -208.739640362834,
+      "e_last": -208.817482348774,
+      "e_max_rel_kcal": 12.12,
+      "fidelity": {
+        "graph_eq": true,
+        "stereo_inv": false,
+        "rmsd_so3_all": 0.00177,
+        "rmsd_o3_all": 0.00177,
+        "rmsd_so3_heavy": 0.00087,
+        "max_dihedral_deg": 10.25,
+        "n_dihedrals": 2,
+        "dE_kcal": 0.0107,
+        "level1_graph": true,
+        "level2_stereo": true,
+        "level3_conf": true,
+        "level4_min": true,
+        "err_class": "exact_match"
+      }
+    },
+    {
+      "arm": "trust_only",
+      "ok": true,
+      "n_cycles": 45,
+      "bmat_rebuilds": 79,
+      "e_first": -208.739640362834,
+      "e_last": -208.817491968198,
+      "e_max_rel_kcal": 0.0,
+      "fidelity": {
+        "graph_eq": true,
+        "stereo_inv": false,
+        "rmsd_so3_all": 0.00256,
+        "rmsd_o3_all": 0.00256,
+        "rmsd_so3_heavy": 0.00238,
+        "max_dihedral_deg": 10.71,
+        "n_dihedrals": 2,
+        "dE_kcal": 0.0047,
+        "level1_graph": true,
+        "level2_stereo": true,
+        "level3_conf": true,
+        "level4_min": true,
+        "err_class": "exact_match"
+      }
+    },
+    {
+      "arm": "hess_only",
+      "ok": true,
+      "n_cycles": 72,
+      "bmat_rebuilds": 401,
+      "e_first": -208.739640362834,
+      "e_last": -208.81750328412,
+      "e_max_rel_kcal": 4.34,
+      "fidelity": {
+        "graph_eq": true,
+        "stereo_inv": false,
+        "rmsd_so3_all": 0.00042,
+        "rmsd_o3_all": 0.00042,
+        "rmsd_so3_heavy": 0.00029,
+        "max_dihedral_deg": 2.36,
+        "n_dihedrals": 2,
+        "dE_kcal": -0.0024,
+        "level1_graph": true,
+        "level2_stereo": true,
+        "level3_conf": true,
+        "level4_min": true,
+        "err_class": "exact_match"
+      }
+    },
+    {
+      "arm": "tightopt_only",
+      "ok": true,
+      "n_cycles": 70,
+      "bmat_rebuilds": 173,
+      "e_first": -208.739640362834,
+      "e_last": -208.817484146134,
+      "e_max_rel_kcal": 2066.17,
+      "fidelity": {
+        "graph_eq": true,
+        "stereo_inv": false,
+        "rmsd_so3_all": 0.0017,
+        "rmsd_o3_all": 0.0017,
+        "rmsd_so3_heavy": 0.00144,
+        "max_dihedral_deg": 8.33,
+        "n_dihedrals": 2,
+        "dE_kcal": 0.0096,
+        "level1_graph": true,
+        "level2_stereo": true,
+        "level3_conf": true,
+        "level4_min": true,
+        "err_class": "exact_match"
+      }
+    }
+  ],
+  "random_shallow_perturbations": [
+    {
+      "rid": "rxnqm_37_RXN_0000145868",
+      "side": "F",
+      "tag": "k5_conf",
+      "sign": "plus",
+      "ok": true,
+      "n_cycles": 27,
+      "n_imag": 0,
+      "lowest_5_cm1": [
+        6.62,
+        30.24,
+        48.01,
+        55.58,
+        85.07
+      ],
+      "e_fin": -1372.166497304016,
+      "fid_vs_orig_mref": {
+        "graph_eq": true,
+        "stereo_inv": false,
+        "rmsd_so3_all": 1.13832,
+        "rmsd_o3_all": 1.13832,
+        "rmsd_so3_heavy": 0.84657,
+        "max_dihedral_deg": 89.38,
+        "n_dihedrals": 4,
+        "dE_kcal": -3.4894,
+        "level1_graph": true,
+        "level2_stereo": true,
+        "level3_conf": false,
+        "level4_min": false,
+        "err_class": "conformer_switch"
+      }
+    },
+    {
+      "rid": "rxnqm_37_RXN_0000145868",
+      "side": "F",
+      "tag": "k5_conf",
+      "sign": "minus",
+      "ok": false,
+      "n_cycles": 22,
+      "n_imag": null,
+      "lowest_5_cm1": [],
+      "e_fin": null,
+      "fid_vs_orig_mref": null
+    },
+    {
+      "rid": "rdb19_30_idx1219",
+      "side": "F",
+      "tag": "m_ref",
+      "sign": "plus",
+      "ok": false,
+      "n_cycles": 29,
+      "n_imag": null,
+      "lowest_5_cm1": [],
+      "e_fin": null,
+      "fid_vs_orig_mref": null
+    },
+    {
+      "rid": "rdb19_30_idx1219",
+      "side": "F",
+      "tag": "m_ref",
+      "sign": "minus",
+      "ok": false,
+      "n_cycles": 31,
+      "n_imag": null,
+      "lowest_5_cm1": [],
+      "e_fin": null,
+      "fid_vs_orig_mref": null
+    }
+  ],
+  "t1x015_reduced_irc": {}
+}

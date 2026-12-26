@@ -1,0 +1,1053 @@
+{
+  "out_file": "results/irc_stopping_phase0/p0_multiframe_opt/t1x_015_rxn9167_B/k005/opt_k005.out",
+  "n_cycles": 70,
+  "cycles": [
+    {
+      "cycle": 1,
+      "e_eh": -208.739640362835,
+      "dE_from_cyc1_kcal": 0.0,
+      "trust_radius": 0.4,
+      "max_step": 0.2289511354,
+      "rms_step": 0.0654653671,
+      "max_grad": 0.1085286104,
+      "notes": [
+        "Warning: the length of the step is outside the trust region - taking restricted step instead"
+      ]
+    },
+    {
+      "cycle": 2,
+      "e_eh": -208.776226376549,
+      "dE_from_cyc1_kcal": -22.958,
+      "trust_radius": 0.3,
+      "max_step": 0.2218023595,
+      "rms_step": 0.0654653671,
+      "max_grad": 0.0773247488,
+      "notes": [
+        "Warning: the length of the step is outside the trust region - taking restricted step instead"
+      ]
+    },
+    {
+      "cycle": 3,
+      "e_eh": -208.800503894858,
+      "dE_from_cyc1_kcal": -38.192,
+      "trust_radius": 0.45,
+      "max_step": 0.3,
+      "rms_step": 0.088426336,
+      "max_grad": 0.0308411411,
+      "notes": [
+        "taking linear step, building new B-matrix and trying again",
+        "taking linear step, building new B-matrix and trying again",
+        "taking linear step, building new B-matrix and trying again",
+        "taking linear step, building new B-matrix and trying again",
+        "taking linear step, building new B-matrix and trying again",
+        "taking linear step, building new B-matrix and trying again"
+      ]
+    },
+    {
+      "cycle": 4,
+      "e_eh": -208.810196852624,
+      "dE_from_cyc1_kcal": -44.275,
+      "trust_radius": 0.3,
+      "max_step": 0.0672544401,
+      "rms_step": 0.0260899059,
+      "max_grad": 0.0205939466,
+      "notes": []
+    },
+    {
+      "cycle": 5,
+      "e_eh": -208.813694228021,
+      "dE_from_cyc1_kcal": -46.47,
+      "trust_radius": 0.3,
+      "max_step": 0.2040909143,
+      "rms_step": 0.0612372436,
+      "max_grad": 0.0089665523,
+      "notes": [
+        "taking linear step, building new B-matrix and trying again",
+        "taking linear step, building new B-matrix and trying again",
+        "taking linear step, building new B-matrix and trying again",
+        "taking linear step, building new B-matrix and trying again",
+        "taking linear step, building new B-matrix and trying again",
+        "taking linear step, building new B-matrix and trying again"
+      ]
+    },
+    {
+      "cycle": 6,
+      "e_eh": -208.815883903573,
+      "dE_from_cyc1_kcal": -47.844,
+      "trust_radius": 0.3,
+      "max_step": 0.031441478,
+      "rms_step": 0.0083310919,
+      "max_grad": 0.0126306928,
+      "notes": []
+    },
+    {
+      "cycle": 7,
+      "e_eh": -208.816363380008,
+      "dE_from_cyc1_kcal": -48.144,
+      "trust_radius": 0.3,
+      "max_step": 0.1151004752,
+      "rms_step": 0.0271614262,
+      "max_grad": 0.0108105937,
+      "notes": [
+        "taking linear step, building new B-matrix and trying again",
+        "taking linear step, building new B-matrix and trying again",
+        "taking linear step, building new B-matrix and trying again",
+        "taking linear step, building new B-matrix and trying again",
+        "taking linear step, building new B-matrix and trying again",
+        "taking linear step, building new B-matrix and trying again"
+      ]
+    },
+    {
+      "cycle": 8,
+      "e_eh": -208.709624634877,
+      "dE_from_cyc1_kcal": 18.835,
+      "trust_radius": 0.2,
+      "max_step": 0.1731019323,
+      "rms_step": 0.043643578,
+      "max_grad": 0.1098523325,
+      "notes": [
+        "Warning: the length of the step is outside the trust region - taking restricted step instead"
+      ]
+    },
+    {
+      "cycle": 9,
+      "e_eh": -208.733680019713,
+      "dE_from_cyc1_kcal": 3.74,
+      "trust_radius": 0.133,
+      "max_step": 0.1217441809,
+      "rms_step": 0.0290957187,
+      "max_grad": 0.1109612662,
+      "notes": [
+        "Warning: the length of the step is outside the trust region - taking restricted step instead"
+      ]
+    },
+    {
+      "cycle": 10,
+      "e_eh": -208.749589986426,
+      "dE_from_cyc1_kcal": -6.243,
+      "trust_radius": 0.2,
+      "max_step": 0.184109773,
+      "rms_step": 0.043643578,
+      "max_grad": 0.1087654101,
+      "notes": [
+        "Warning: the length of the step is outside the trust region - taking restricted step instead"
+      ]
+    },
+    {
+      "cycle": 11,
+      "e_eh": -208.772225646617,
+      "dE_from_cyc1_kcal": -20.448,
+      "trust_radius": 0.3,
+      "max_step": 0.2714554534,
+      "rms_step": 0.0654653671,
+      "max_grad": 0.0986583028,
+      "notes": [
+        "Warning: the length of the step is outside the trust region - taking restricted step instead"
+      ]
+    },
+    {
+      "cycle": 12,
+      "e_eh": -208.799561807883,
+      "dE_from_cyc1_kcal": -37.601,
+      "trust_radius": 0.45,
+      "max_step": 0.3,
+      "rms_step": 0.0930568373,
+      "max_grad": 0.0591674183,
+      "notes": [
+        "Warning: the length of the step is outside the trust region - taking restricted step instead",
+        "taking linear step, building new B-matrix and trying again",
+        "taking linear step, building new B-matrix and trying again",
+        "taking linear step, building new B-matrix and trying again",
+        "taking linear step, building new B-matrix and trying again",
+        "taking linear step, building new B-matrix and trying again"
+      ]
+    },
+    {
+      "cycle": 13,
+      "e_eh": -208.578407322052,
+      "dE_from_cyc1_kcal": 101.175,
+      "trust_radius": 0.675,
+      "max_step": 0.3,
+      "rms_step": 0.0744657651,
+      "max_grad": 0.0669036865,
+      "notes": []
+    },
+    {
+      "cycle": 14,
+      "e_eh": -208.60741822959,
+      "dE_from_cyc1_kcal": 82.971,
+      "trust_radius": 0.45,
+      "max_step": 0.3,
+      "rms_step": 0.0733194428,
+      "max_grad": 0.0743489652,
+      "notes": [
+        "Warning: the length of the step is outside the trust region - taking restricted step instead"
+      ]
+    },
+    {
+      "cycle": 15,
+      "e_eh": -208.632654359038,
+      "dE_from_cyc1_kcal": 67.135,
+      "trust_radius": 0.3,
+      "max_step": 0.2935676389,
+      "rms_step": 0.0654653671,
+      "max_grad": 0.0813986087,
+      "notes": [
+        "Warning: the length of the step is outside the trust region - taking restricted step instead"
+      ]
+    },
+    {
+      "cycle": 16,
+      "e_eh": -208.656599062644,
+      "dE_from_cyc1_kcal": 52.109,
+      "trust_radius": 0.45,
+      "max_step": 0.3,
+      "rms_step": 0.0676269788,
+      "max_grad": 0.0875151415,
+      "notes": [
+        "Warning: the length of the step is outside the trust region - taking restricted step instead"
+      ]
+    },
+    {
+      "cycle": 17,
+      "e_eh": -208.680152284962,
+      "dE_from_cyc1_kcal": 37.329,
+      "trust_radius": 0.675,
+      "max_step": 0.3,
+      "rms_step": 0.0696665147,
+      "max_grad": 0.0920875459,
+      "notes": [
+        "Warning: the length of the step is outside the trust region - taking restricted step instead"
+      ]
+    },
+    {
+      "cycle": 18,
+      "e_eh": -208.701047057756,
+      "dE_from_cyc1_kcal": 24.218,
+      "trust_radius": 0.7,
+      "max_step": 0.3,
+      "rms_step": 0.0720755075,
+      "max_grad": 0.0922625451,
+      "notes": [
+        "Warning: the length of the step is outside the trust region - taking restricted step instead"
+      ]
+    },
+    {
+      "cycle": 19,
+      "e_eh": -208.73361469097,
+      "dE_from_cyc1_kcal": 3.781,
+      "trust_radius": 0.7,
+      "max_step": 0.3,
+      "rms_step": 0.1088294769,
+      "max_grad": 0.0786042151,
+      "notes": [
+        "Warning: the length of the step is outside the trust region - taking restricted step instead"
+      ]
+    },
+    {
+      "cycle": 20,
+      "e_eh": -208.776077849712,
+      "dE_from_cyc1_kcal": -22.865,
+      "trust_radius": 0.7,
+      "max_step": 0.3,
+      "rms_step": 0.0955424917,
+      "max_grad": 0.0584299389,
+      "notes": [
+        "Warning: the length of the step is outside the trust region - taking restricted step instead"
+      ]
+    },
+    {
+      "cycle": 21,
+      "e_eh": -208.787774380736,
+      "dE_from_cyc1_kcal": -30.205,
+      "trust_radius": 0.7,
+      "max_step": 0.3,
+      "rms_step": 0.0913560233,
+      "max_grad": 0.0868000728,
+      "notes": []
+    },
+    {
+      "cycle": 22,
+      "e_eh": -208.806057400606,
+      "dE_from_cyc1_kcal": -41.677,
+      "trust_radius": 0.7,
+      "max_step": 0.3,
+      "rms_step": 0.0701657673,
+      "max_grad": 0.0323895401,
+      "notes": [
+        "taking linear step, building new B-matrix and trying again",
+        "taking linear step, building new B-matrix and trying again",
+        "taking linear step, building new B-matrix and trying again",
+        "taking linear step, building new B-matrix and trying again",
+        "taking linear step, building new B-matrix and trying again",
+        "taking linear step, building new B-matrix and trying again"
+      ]
+    },
+    {
+      "cycle": 23,
+      "e_eh": -208.56262060316,
+      "dE_from_cyc1_kcal": 111.082,
+      "trust_radius": 0.7,
+      "max_step": 0.2544380772,
+      "rms_step": 0.1026197997,
+      "max_grad": 0.1154290993,
+      "notes": []
+    },
+    {
+      "cycle": 24,
+      "e_eh": -208.615966411165,
+      "dE_from_cyc1_kcal": 77.607,
+      "trust_radius": 0.467,
+      "max_step": 0.3,
+      "rms_step": 0.0960979721,
+      "max_grad": 0.0903034654,
+      "notes": [
+        "Warning: the length of the step is outside the trust region - taking restricted step instead"
+      ]
+    },
+    {
+      "cycle": 25,
+      "e_eh": -208.663763532637,
+      "dE_from_cyc1_kcal": 47.613,
+      "trust_radius": 0.467,
+      "max_step": 0.3,
+      "rms_step": 0.0884144377,
+      "max_grad": 0.102588515,
+      "notes": [
+        "Warning: the length of the step is outside the trust region - taking restricted step instead"
+      ]
+    },
+    {
+      "cycle": 26,
+      "e_eh": -208.701418336455,
+      "dE_from_cyc1_kcal": 23.985,
+      "trust_radius": 0.7,
+      "max_step": 0.3,
+      "rms_step": 0.1037859051,
+      "max_grad": 0.1125620647,
+      "notes": [
+        "Warning: the length of the step is outside the trust region - taking restricted step instead",
+        "taking linear step, building new B-matrix and trying again",
+        "taking linear step, building new B-matrix and trying again",
+        "taking linear step, building new B-matrix and trying again",
+        "taking linear step, building new B-matrix and trying again",
+        "taking linear step, building new B-matrix and trying again"
+      ]
+    },
+    {
+      "cycle": 27,
+      "e_eh": -208.351589287693,
+      "dE_from_cyc1_kcal": 243.506,
+      "trust_radius": 0.7,
+      "max_step": 0.2472182667,
+      "rms_step": 0.0902492711,
+      "max_grad": 0.1200043591,
+      "notes": []
+    },
+    {
+      "cycle": 28,
+      "e_eh": -208.399273789787,
+      "dE_from_cyc1_kcal": 213.583,
+      "trust_radius": 0.467,
+      "max_step": 0.3,
+      "rms_step": 0.1003282148,
+      "max_grad": 0.0941804978,
+      "notes": [
+        "Warning: the length of the step is outside the trust region - taking restricted step instead"
+      ]
+    },
+    {
+      "cycle": 29,
+      "e_eh": -208.4491037064,
+      "dE_from_cyc1_kcal": 182.315,
+      "trust_radius": 0.467,
+      "max_step": 0.3,
+      "rms_step": 0.1003688089,
+      "max_grad": 0.0670608457,
+      "notes": [
+        "Warning: the length of the step is outside the trust region - taking restricted step instead"
+      ]
+    },
+    {
+      "cycle": 30,
+      "e_eh": -208.485222449224,
+      "dE_from_cyc1_kcal": 159.65,
+      "trust_radius": 0.7,
+      "max_step": 0.3,
+      "rms_step": 0.1250979758,
+      "max_grad": 0.0700635172,
+      "notes": []
+    },
+    {
+      "cycle": 31,
+      "e_eh": -208.524510046567,
+      "dE_from_cyc1_kcal": 134.996,
+      "trust_radius": 0.7,
+      "max_step": 0.3,
+      "rms_step": 0.1298456592,
+      "max_grad": 0.1077651064,
+      "notes": []
+    },
+    {
+      "cycle": 32,
+      "e_eh": -208.572768226961,
+      "dE_from_cyc1_kcal": 104.714,
+      "trust_radius": 0.7,
+      "max_step": 0.3,
+      "rms_step": 0.1115495599,
+      "max_grad": 0.0847883469,
+      "notes": []
+    },
+    {
+      "cycle": 33,
+      "e_eh": -208.626780359626,
+      "dE_from_cyc1_kcal": 70.821,
+      "trust_radius": 0.7,
+      "max_step": 0.3,
+      "rms_step": 0.118822326,
+      "max_grad": 0.1504007499,
+      "notes": [
+        "Warning: the length of the step is outside the trust region - taking restricted step instead"
+      ]
+    },
+    {
+      "cycle": 34,
+      "e_eh": -208.683809302372,
+      "dE_from_cyc1_kcal": 35.035,
+      "trust_radius": 0.7,
+      "max_step": 0.3,
+      "rms_step": 0.1308701946,
+      "max_grad": 0.1286310197,
+      "notes": [
+        "Warning: the length of the step is outside the trust region - taking restricted step instead"
+      ]
+    },
+    {
+      "cycle": 35,
+      "e_eh": -208.654170832536,
+      "dE_from_cyc1_kcal": 53.633,
+      "trust_radius": 0.7,
+      "max_step": 0.3,
+      "rms_step": 0.0998131852,
+      "max_grad": 0.251265868,
+      "notes": []
+    },
+    {
+      "cycle": 36,
+      "e_eh": -208.708089673976,
+      "dE_from_cyc1_kcal": 19.798,
+      "trust_radius": 0.467,
+      "max_step": 0.3,
+      "rms_step": 0.0984843167,
+      "max_grad": 0.1877574836,
+      "notes": [
+        "Warning: the length of the step is outside the trust region - taking restricted step instead"
+      ]
+    },
+    {
+      "cycle": 37,
+      "e_eh": -208.72674263361,
+      "dE_from_cyc1_kcal": 8.093,
+      "trust_radius": 0.7,
+      "max_step": 0.3,
+      "rms_step": 0.1057178744,
+      "max_grad": 0.0533708008,
+      "notes": []
+    },
+    {
+      "cycle": 38,
+      "e_eh": -208.730584606509,
+      "dE_from_cyc1_kcal": 5.683,
+      "trust_radius": 0.467,
+      "max_step": 0.3,
+      "rms_step": 0.0997190499,
+      "max_grad": 0.113638259,
+      "notes": [
+        "Warning: the length of the step is outside the trust region - taking restricted step instead"
+      ]
+    },
+    {
+      "cycle": 39,
+      "e_eh": -208.738722745933,
+      "dE_from_cyc1_kcal": 0.576,
+      "trust_radius": 0.311,
+      "max_step": 0.0775907767,
+      "rms_step": 0.0324592741,
+      "max_grad": 0.0411735904,
+      "notes": []
+    },
+    {
+      "cycle": 40,
+      "e_eh": -208.740668213148,
+      "dE_from_cyc1_kcal": -0.645,
+      "trust_radius": 0.311,
+      "max_step": 0.1583128175,
+      "rms_step": 0.0472162542,
+      "max_grad": 0.0093716719,
+      "notes": []
+    },
+    {
+      "cycle": 41,
+      "e_eh": -208.740493591152,
+      "dE_from_cyc1_kcal": -0.535,
+      "trust_radius": 0.467,
+      "max_step": 0.1100375448,
+      "rms_step": 0.0385724598,
+      "max_grad": 0.0161398846,
+      "notes": []
+    },
+    {
+      "cycle": 42,
+      "e_eh": -208.740903468812,
+      "dE_from_cyc1_kcal": -0.793,
+      "trust_radius": 0.311,
+      "max_step": 0.2575759632,
+      "rms_step": 0.0626399043,
+      "max_grad": 0.0110177395,
+      "notes": []
+    },
+    {
+      "cycle": 43,
+      "e_eh": -208.740792052518,
+      "dE_from_cyc1_kcal": -0.723,
+      "trust_radius": 0.467,
+      "max_step": 0.0895539047,
+      "rms_step": 0.0241461915,
+      "max_grad": 0.0047587316,
+      "notes": []
+    },
+    {
+      "cycle": 44,
+      "e_eh": -208.741133319048,
+      "dE_from_cyc1_kcal": -0.937,
+      "trust_radius": 0.311,
+      "max_step": 0.014872161,
+      "rms_step": 0.0062850987,
+      "max_grad": 0.0031959191,
+      "notes": []
+    },
+    {
+      "cycle": 45,
+      "e_eh": -208.74117994652,
+      "dE_from_cyc1_kcal": -0.966,
+      "trust_radius": 0.311,
+      "max_step": 0.0497888397,
+      "rms_step": 0.0209103858,
+      "max_grad": 0.0023933752,
+      "notes": []
+    },
+    {
+      "cycle": 46,
+      "e_eh": -208.741271594601,
+      "dE_from_cyc1_kcal": -1.024,
+      "trust_radius": 0.207,
+      "max_step": 0.0508410996,
+      "rms_step": 0.0201169129,
+      "max_grad": 0.0027194586,
+      "notes": []
+    },
+    {
+      "cycle": 47,
+      "e_eh": -208.741326997711,
+      "dE_from_cyc1_kcal": -1.058,
+      "trust_radius": 0.207,
+      "max_step": 0.0861554796,
+      "rms_step": 0.0355133766,
+      "max_grad": 0.0026363486,
+      "notes": []
+    },
+    {
+      "cycle": 48,
+      "e_eh": -208.741446963961,
+      "dE_from_cyc1_kcal": -1.134,
+      "trust_radius": 0.311,
+      "max_step": 0.0724555781,
+      "rms_step": 0.0279127419,
+      "max_grad": 0.0044023913,
+      "notes": []
+    },
+    {
+      "cycle": 49,
+      "e_eh": -208.741562560388,
+      "dE_from_cyc1_kcal": -1.206,
+      "trust_radius": 0.311,
+      "max_step": 0.021414581,
+      "rms_step": 0.0083334721,
+      "max_grad": 0.002884602,
+      "notes": []
+    },
+    {
+      "cycle": 50,
+      "e_eh": -208.741614783996,
+      "dE_from_cyc1_kcal": -1.239,
+      "trust_radius": 0.207,
+      "max_step": 0.0431094122,
+      "rms_step": 0.0119447586,
+      "max_grad": 0.0019183793,
+      "notes": []
+    },
+    {
+      "cycle": 51,
+      "e_eh": -208.741655650151,
+      "dE_from_cyc1_kcal": -1.265,
+      "trust_radius": 0.207,
+      "max_step": 0.0364048317,
+      "rms_step": 0.0140037255,
+      "max_grad": 0.0031334616,
+      "notes": []
+    },
+    {
+      "cycle": 52,
+      "e_eh": -208.741758104775,
+      "dE_from_cyc1_kcal": -1.329,
+      "trust_radius": 0.311,
+      "max_step": 0.1907395346,
+      "rms_step": 0.0678900103,
+      "max_grad": 0.0047506586,
+      "notes": [
+        "Warning: the length of the step is outside the trust region - taking restricted step instead"
+      ]
+    },
+    {
+      "cycle": 53,
+      "e_eh": -208.74217608494,
+      "dE_from_cyc1_kcal": -1.591,
+      "trust_radius": 0.207,
+      "max_step": 0.1325453822,
+      "rms_step": 0.0452600069,
+      "max_grad": 0.0075577689,
+      "notes": [
+        "Warning: the length of the step is outside the trust region - taking restricted step instead"
+      ]
+    },
+    {
+      "cycle": 54,
+      "e_eh": -208.742441472201,
+      "dE_from_cyc1_kcal": -1.758,
+      "trust_radius": 0.138,
+      "max_step": 0.0766188706,
+      "rms_step": 0.0301733379,
+      "max_grad": 0.0054854583,
+      "notes": [
+        "Warning: the length of the step is outside the trust region - taking restricted step instead"
+      ]
+    },
+    {
+      "cycle": 55,
+      "e_eh": -208.742588831443,
+      "dE_from_cyc1_kcal": -1.85,
+      "trust_radius": 0.207,
+      "max_step": 0.124251601,
+      "rms_step": 0.0452600069,
+      "max_grad": 0.0045443746,
+      "notes": [
+        "Warning: the length of the step is outside the trust region - taking restricted step instead"
+      ]
+    },
+    {
+      "cycle": 56,
+      "e_eh": -208.742733259452,
+      "dE_from_cyc1_kcal": -1.941,
+      "trust_radius": 0.207,
+      "max_step": 0.120380128,
+      "rms_step": 0.0379111072,
+      "max_grad": 0.0036770171,
+      "notes": []
+    },
+    {
+      "cycle": 57,
+      "e_eh": -208.742799285969,
+      "dE_from_cyc1_kcal": -1.982,
+      "trust_radius": 0.207,
+      "max_step": 0.0409052035,
+      "rms_step": 0.0144225497,
+      "max_grad": 0.0083929914,
+      "notes": []
+    },
+    {
+      "cycle": 58,
+      "e_eh": -208.742901511688,
+      "dE_from_cyc1_kcal": -2.046,
+      "trust_radius": 0.138,
+      "max_step": 0.0292856493,
+      "rms_step": 0.0110084151,
+      "max_grad": 0.0017584517,
+      "notes": []
+    },
+    {
+      "cycle": 59,
+      "e_eh": -208.742913869908,
+      "dE_from_cyc1_kcal": -2.054,
+      "trust_radius": 0.207,
+      "max_step": 0.0398742806,
+      "rms_step": 0.0132533254,
+      "max_grad": 0.0024197403,
+      "notes": []
+    },
+    {
+      "cycle": 60,
+      "e_eh": -208.742925040543,
+      "dE_from_cyc1_kcal": -2.061,
+      "trust_radius": 0.311,
+      "max_step": 0.0042389724,
+      "rms_step": 0.0012940912,
+      "max_grad": 0.0012460245,
+      "notes": []
+    },
+    {
+      "cycle": 61,
+      "e_eh": -208.7429263742,
+      "dE_from_cyc1_kcal": -2.062,
+      "trust_radius": 0.467,
+      "max_step": 0.0031884014,
+      "rms_step": 0.0008882312,
+      "max_grad": 0.0004027695,
+      "notes": []
+    },
+    {
+      "cycle": 62,
+      "e_eh": -208.742927062992,
+      "dE_from_cyc1_kcal": -2.062,
+      "trust_radius": 0.467,
+      "max_step": 0.0029693685,
+      "rms_step": 0.0012233165,
+      "max_grad": 0.0003238211,
+      "notes": []
+    },
+    {
+      "cycle": 63,
+      "e_eh": -208.742930158598,
+      "dE_from_cyc1_kcal": -2.064,
+      "trust_radius": 0.467,
+      "max_step": 0.0038819976,
+      "rms_step": 0.0016275489,
+      "max_grad": 0.0003037973,
+      "notes": []
+    },
+    {
+      "cycle": 64,
+      "e_eh": -208.742932832222,
+      "dE_from_cyc1_kcal": -2.066,
+      "trust_radius": 0.311,
+      "max_step": 0.0108267154,
+      "rms_step": 0.004456619,
+      "max_grad": 0.0003891634,
+      "notes": []
+    },
+    {
+      "cycle": 65,
+      "e_eh": -208.742936845688,
+      "dE_from_cyc1_kcal": -2.069,
+      "trust_radius": 0.207,
+      "max_step": 0.0035131376,
+      "rms_step": 0.0009236629,
+      "max_grad": 0.0003515087,
+      "notes": []
+    },
+    {
+      "cycle": 66,
+      "e_eh": -208.742936061049,
+      "dE_from_cyc1_kcal": -2.068,
+      "trust_radius": 0.138,
+      "max_step": 0.007981546,
+      "rms_step": 0.0036288153,
+      "max_grad": 0.0001813977,
+      "notes": []
+    },
+    {
+      "cycle": 67,
+      "e_eh": -208.742936781005,
+      "dE_from_cyc1_kcal": -2.069,
+      "trust_radius": 0.1,
+      "max_step": 0.0013033615,
+      "rms_step": 0.0005459805,
+      "max_grad": 0.0001700146,
+      "notes": []
+    },
+    {
+      "cycle": 68,
+      "e_eh": -208.742936451122,
+      "dE_from_cyc1_kcal": -2.068,
+      "trust_radius": 0.15,
+      "max_step": 0.0039461673,
+      "rms_step": 0.0011869813,
+      "max_grad": 0.0001306095,
+      "notes": []
+    },
+    {
+      "cycle": 69,
+      "e_eh": -208.742938615522,
+      "dE_from_cyc1_kcal": -2.07,
+      "trust_radius": 0.1,
+      "max_step": 0.0013653321,
+      "rms_step": 0.0004751018,
+      "max_grad": 4.97972e-05,
+      "notes": []
+    },
+    {
+      "cycle": 70,
+      "e_eh": -208.742939542279,
+      "dE_from_cyc1_kcal": -2.07,
+      "trust_radius": 0.1,
+      "max_step": 0.0007901447,
+      "rms_step": 0.0003647125,
+      "max_grad": 4.45456e-05,
+      "notes": []
+    }
+  ],
+  "peak_xyz": {
+    "n_trj_frames": 71,
+    "step0_xyz": [
+      [
+        1.851088,
+        0.52405,
+        -0.007183
+      ],
+      [
+        0.806639,
+        -0.046768,
+        -0.202775
+      ],
+      [
+        -0.524,
+        -0.579069,
+        -0.108308
+      ],
+      [
+        -1.640422,
+        0.351406,
+        -0.378423
+      ],
+      [
+        -2.520467,
+        1.082259,
+        -0.574145
+      ],
+      [
+        2.589877,
+        0.944383,
+        0.628832
+      ],
+      [
+        0.107251,
+        -0.648909,
+        0.91806
+      ],
+      [
+        -0.772261,
+        -1.6203,
+        -0.320283
+      ]
+    ],
+    "step5_xyz": [
+      [
+        1.903983,
+        0.571564,
+        -0.024927
+      ],
+      [
+        0.82593,
+        0.03651,
+        -0.046335
+      ],
+      [
+        -0.498133,
+        -0.593522,
+        0.021412
+      ],
+      [
+        -1.591912,
+        0.320461,
+        -0.334889
+      ],
+      [
+        -2.462498,
+        1.032153,
+        -0.600718
+      ],
+      [
+        2.864835,
+        1.008213,
+        0.18668
+      ],
+      [
+        -0.662799,
+        -0.946218,
+        1.048373
+      ],
+      [
+        -0.550549,
+        -1.474159,
+        -0.630496
+      ]
+    ],
+    "step25_xyz": [
+      [
+        1.862921,
+        0.418032,
+        -0.274757
+      ],
+      [
+        0.780482,
+        0.038303,
+        -0.052567
+      ],
+      [
+        -0.529309,
+        -0.610819,
+        0.094891
+      ],
+      [
+        -1.640409,
+        0.304015,
+        -0.29418
+      ],
+      [
+        -2.510747,
+        0.999259,
+        -0.577317
+      ],
+      [
+        3.238818,
+        1.19207,
+        0.230889
+      ],
+      [
+        -0.725475,
+        -0.950275,
+        1.139432
+      ],
+      [
+        -0.647423,
+        -1.435584,
+        -0.64729
+      ]
+    ],
+    "step26_xyz": [
+      [
+        1.798679,
+        0.385974,
+        -1.027128
+      ],
+      [
+        0.999506,
+        -0.474456,
+        -0.420987
+      ],
+      [
+        -0.592152,
+        -0.657721,
+        -0.298325
+      ],
+      [
+        -1.581956,
+        0.333149,
+        -0.395171
+      ],
+      [
+        -2.344418,
+        1.145636,
+        -0.477999
+      ],
+      [
+        2.802568,
+        1.585942,
+        1.532961
+      ],
+      [
+        0.185733,
+        -0.490116,
+        1.00598
+      ],
+      [
+        -1.439102,
+        -1.873406,
+        -0.300233
+      ]
+    ],
+    "step27_xyz": [
+      [
+        1.731748,
+        0.309763,
+        -1.199719
+      ],
+      [
+        0.975607,
+        -0.485311,
+        -0.487971
+      ],
+      [
+        -0.509713,
+        -0.63676,
+        -0.221544
+      ],
+      [
+        -1.483032,
+        0.391797,
+        -0.351174
+      ],
+      [
+        -2.25992,
+        1.237785,
+        -0.464548
+      ],
+      [
+        2.29052,
+        1.368025,
+        1.535436
+      ],
+      [
+        0.346676,
+        -0.421287,
+        0.983773
+      ],
+      [
+        -1.263028,
+        -1.80901,
+        -0.175154
+      ]
+    ],
+    "final_xyz": [
+      [
+        1.477081,
+        0.888589,
+        -1.110582
+      ],
+      [
+        1.080451,
+        0.066266,
+        -0.177875
+      ],
+      [
+        -0.283399,
+        -0.330336,
+        0.324438
+      ],
+      [
+        -1.375104,
+        0.352152,
+        -0.381106
+      ],
+      [
+        -2.245646,
+        0.88067,
+        -0.927196
+      ],
+      [
+        1.964955,
+        -0.388101,
+        0.28679
+      ],
+      [
+        -0.367568,
+        -0.103006,
+        1.392804
+      ],
+      [
+        -0.421911,
+        -1.411232,
+        0.211827
+      ]
+    ]
+  }
+}

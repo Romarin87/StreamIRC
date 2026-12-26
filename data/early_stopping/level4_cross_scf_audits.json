@@ -1,0 +1,424 @@
+[
+  {
+    "rid": "rxnqm_26_RXN_0000104593",
+    "side": "F",
+    "tag": "k1",
+    "rmsd_aligned_A": 1.27895,
+    "max_atom_disp_A": 2.65231,
+    "top_atom_disps": [
+      [
+        2.6523,
+        12,
+        1
+      ],
+      [
+        2.4746,
+        11,
+        1
+      ],
+      [
+        1.9526,
+        10,
+        1
+      ],
+      [
+        1.6804,
+        9,
+        1
+      ],
+      [
+        1.4902,
+        3,
+        8
+      ],
+      [
+        1.4066,
+        2,
+        16
+      ]
+    ],
+    "top_bond_diffs": [],
+    "ref_native": {
+      "ok": true,
+      "e_eh": -1371.82537343,
+      "stab_lines": [
+        "Tobias Risthaus        : pre 6.0 range-separated hybrid DFT and stability analysis",
+        "WAVEFUNCTION STABILITY ANALYSIS",
+        "The eigenvalues of the stability matrix:",
+        "The stability analysis shows that the wavefunction is stable",
+        "SCF Stability Analysis      ....       2.691 sec  ( 61.2%)"
+      ],
+      "stable": null,
+      "stab_roots_ev": [],
+      "s2": null,
+      "mulliken_charges": [
+        -0.3771,
+        0.1428,
+        -0.4732,
+        -0.2388,
+        0.2626,
+        -0.3851,
+        -0.2774,
+        -0.3978,
+        0.1369,
+        0.1307,
+        0.156,
+        0.2928,
+        0.0955,
+        0.1504,
+        0.1558,
+        0.1366,
+        0.1396,
+        0.1467,
+        0.2031
+      ]
+    },
+    "mk_native": {
+      "ok": true,
+      "e_eh": -1371.83032575,
+      "stab_lines": [
+        "Tobias Risthaus        : pre 6.0 range-separated hybrid DFT and stability analysis",
+        "WAVEFUNCTION STABILITY ANALYSIS",
+        "The eigenvalues of the stability matrix:",
+        "The stability analysis shows that the wavefunction is stable",
+        "SCF Stability Analysis      ....       4.309 sec  (101.8%)"
+      ],
+      "stable": null,
+      "stab_roots_ev": [],
+      "s2": null,
+      "mulliken_charges": [
+        -0.3961,
+        0.1344,
+        -0.4496,
+        -0.1924,
+        0.1369,
+        -0.3715,
+        -0.2609,
+        -0.3519,
+        0.1368,
+        0.1242,
+        0.1513,
+        0.2915,
+        0.1087,
+        0.16,
+        0.1639,
+        0.1408,
+        0.1497,
+        0.1604,
+        0.1637
+      ]
+    },
+    "mk_from_ref_gbw": {
+      "ok": true,
+      "e_eh": -1371.83032663,
+      "s2": null,
+      "mulliken_charges": [
+        -0.3961,
+        0.1344,
+        -0.4496,
+        -0.1924,
+        0.1369,
+        -0.3715,
+        -0.2609,
+        -0.3519,
+        0.1368,
+        0.1242,
+        0.1513,
+        0.2915,
+        0.1087,
+        0.16,
+        0.1639,
+        0.1408,
+        0.1497,
+        0.1604,
+        0.1637
+      ]
+    },
+    "ref_from_mk_gbw": {
+      "ok": true,
+      "e_eh": -1371.82536917,
+      "s2": null,
+      "mulliken_charges": [
+        -0.3771,
+        0.1428,
+        -0.4732,
+        -0.2388,
+        0.2626,
+        -0.3851,
+        -0.2774,
+        -0.3977,
+        0.1369,
+        0.1307,
+        0.156,
+        0.2928,
+        0.0955,
+        0.1504,
+        0.1558,
+        0.1366,
+        0.1396,
+        0.1467,
+        0.2031
+      ]
+    },
+    "deltas_kcal": {
+      "mk_minus_ref_native": -3.1076,
+      "mk_from_ref_gbw_minus_ref": -3.1082,
+      "ref_from_mk_gbw_minus_mk": 3.1103,
+      "same_geom_mk_two_solutions": 0.0006,
+      "same_geom_ref_two_solutions": 0.0027
+    },
+    "interp_scan_from_ref_gbw": [
+      {
+        "lambda": 0.0,
+        "e_eh": -1371.82537406,
+        "dE_from_ref_kcal": -0.0004
+      },
+      {
+        "lambda": 0.25,
+        "e_eh": -1369.37646781,
+        "dE_from_ref_kcal": 1536.7115
+      },
+      {
+        "lambda": 0.5,
+        "e_eh": -1336.39182787,
+        "dE_from_ref_kcal": 22234.8855
+      },
+      {
+        "lambda": 0.75,
+        "e_eh": -1369.42587389,
+        "dE_from_ref_kcal": 1505.7087
+      },
+      {
+        "lambda": 1.0,
+        "e_eh": -1371.83032663,
+        "dE_from_ref_kcal": -3.1082
+      }
+    ],
+    "freq_ref": {
+      "ok": true,
+      "n_imag": 0,
+      "lowest_5_cm1": [
+        30.83,
+        39.31,
+        57.04,
+        63.58,
+        82.29
+      ]
+    },
+    "freq_mk": {
+      "ok": true,
+      "n_imag": 0,
+      "lowest_5_cm1": [
+        20.71,
+        30.13,
+        54.46,
+        77.18,
+        88.67
+      ]
+    }
+  },
+  {
+    "rid": "rdb19_20_idx639",
+    "side": "B",
+    "tag": "k8",
+    "rmsd_aligned_A": 0.40672,
+    "max_atom_disp_A": 1.09511,
+    "top_atom_disps": [
+      [
+        1.0951,
+        21,
+        1
+      ],
+      [
+        0.8853,
+        19,
+        1
+      ],
+      [
+        0.4906,
+        17,
+        1
+      ],
+      [
+        0.415,
+        7,
+        8
+      ],
+      [
+        0.4113,
+        14,
+        1
+      ],
+      [
+        0.3486,
+        18,
+        6
+      ]
+    ],
+    "top_bond_diffs": [],
+    "ref_native": {
+      "ok": true,
+      "e_eh": -386.81931427,
+      "stab_lines": [
+        "Tobias Risthaus        : pre 6.0 range-separated hybrid DFT and stability analysis",
+        "WAVEFUNCTION STABILITY ANALYSIS",
+        "The eigenvalues of the stability matrix:",
+        "The stability analysis shows that the wavefunction is stable",
+        "SCF Stability Analysis      ....       8.528 sec  ( 35.7%)"
+      ],
+      "stable": null,
+      "stab_roots_ev": [],
+      "s2": 0.753712,
+      "mulliken_charges": [
+        -0.3617,
+        -0.1661,
+        0.036,
+        -0.3469,
+        0.2525,
+        -0.3036,
+        -0.3861,
+        0.1112,
+        0.1105,
+        0.115,
+        0.0916,
+        0.1068,
+        0.0886,
+        0.1052,
+        0.1135,
+        0.1204,
+        0.3143,
+        -0.3956,
+        0.1349,
+        0.1308,
+        0.1287
+      ]
+    },
+    "mk_native": {
+      "ok": true,
+      "e_eh": -386.8198363,
+      "stab_lines": [
+        "Tobias Risthaus        : pre 6.0 range-separated hybrid DFT and stability analysis",
+        "WAVEFUNCTION STABILITY ANALYSIS",
+        "The eigenvalues of the stability matrix:",
+        "The stability analysis shows that the wavefunction is stable",
+        "SCF Stability Analysis      ....       9.513 sec  ( 38.1%)"
+      ],
+      "stable": null,
+      "stab_roots_ev": [],
+      "s2": 0.753666,
+      "mulliken_charges": [
+        -0.3633,
+        -0.1632,
+        0.0181,
+        -0.354,
+        0.2583,
+        -0.3016,
+        -0.39,
+        0.1116,
+        0.1112,
+        0.1152,
+        0.0938,
+        0.1078,
+        0.1024,
+        0.1071,
+        0.1139,
+        0.1231,
+        0.3145,
+        -0.4067,
+        0.149,
+        0.1267,
+        0.1261
+      ]
+    },
+    "mk_from_ref_gbw": {
+      "ok": true,
+      "e_eh": -386.81983647,
+      "s2": 0.753667,
+      "mulliken_charges": [
+        -0.3633,
+        -0.1632,
+        0.0181,
+        -0.354,
+        0.2583,
+        -0.3016,
+        -0.39,
+        0.1116,
+        0.1112,
+        0.1152,
+        0.0938,
+        0.1078,
+        0.1024,
+        0.1071,
+        0.1139,
+        0.1231,
+        0.3145,
+        -0.4067,
+        0.149,
+        0.1267,
+        0.1261
+      ]
+    },
+    "ref_from_mk_gbw": {
+      "ok": true,
+      "e_eh": -386.81931548,
+      "s2": 0.753712,
+      "mulliken_charges": [
+        -0.3617,
+        -0.1661,
+        0.036,
+        -0.3469,
+        0.2525,
+        -0.3036,
+        -0.3861,
+        0.1112,
+        0.1105,
+        0.115,
+        0.0916,
+        0.1068,
+        0.0886,
+        0.1052,
+        0.1135,
+        0.1204,
+        0.3143,
+        -0.3956,
+        0.1349,
+        0.1308,
+        0.1287
+      ]
+    },
+    "deltas_kcal": {
+      "mk_minus_ref_native": -0.3276,
+      "mk_from_ref_gbw_minus_ref": -0.3277,
+      "ref_from_mk_gbw_minus_mk": 0.3268,
+      "same_geom_mk_two_solutions": 0.0001,
+      "same_geom_ref_two_solutions": -0.0008
+    },
+    "interp_scan_from_ref_gbw": [
+      {
+        "lambda": 0.0,
+        "e_eh": -386.81931474,
+        "dE_from_ref_kcal": -0.0003
+      },
+      {
+        "lambda": 0.25,
+        "e_eh": -386.8131514,
+        "dE_from_ref_kcal": 3.8673
+      },
+      {
+        "lambda": 0.5,
+        "e_eh": -386.80777425,
+        "dE_from_ref_kcal": 7.2415
+      },
+      {
+        "lambda": 0.75,
+        "e_eh": -386.81347775,
+        "dE_from_ref_kcal": 3.6625
+      },
+      {
+        "lambda": 1.0,
+        "e_eh": -386.81983647,
+        "dE_from_ref_kcal": -0.3277
+      }
+    ]
+  }
+]

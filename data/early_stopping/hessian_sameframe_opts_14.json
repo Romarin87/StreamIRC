@@ -1,0 +1,432 @@
+{
+  "missing_opts": [
+    {
+      "rid": "mobh35_r06_Fe",
+      "side": "B",
+      "k": 25,
+      "n_frames": 83,
+      "orca": {
+        "rc": 0,
+        "wall_s": 171.416,
+        "terminated_normally": true,
+        "opt_converged": true,
+        "timed_out": false,
+        "opt_cycles": 15,
+        "grad_calls": 15,
+        "e_opt_eh": -2598.991649322361
+      },
+      "fidelity": {
+        "graph_eq": true,
+        "stereo_inv": false,
+        "rmsd_so3_all": 0.00167,
+        "rmsd_o3_all": 0.00167,
+        "rmsd_so3_heavy": 0.00115,
+        "max_dihedral_deg": 4.71,
+        "n_dihedrals": 55,
+        "dE_kcal": 0.0003,
+        "level1_graph": true,
+        "level2_stereo": true,
+        "level3_conf": true,
+        "level4_min": true,
+        "err_class": "exact_match"
+      }
+    },
+    {
+      "rid": "rdb19_06_idx5027",
+      "side": "B",
+      "k": 12,
+      "n_frames": 31,
+      "orca": {
+        "rc": -1,
+        "wall_s": 3600.004,
+        "terminated_normally": false,
+        "opt_converged": false,
+        "timed_out": true
+      },
+      "fidelity": {}
+    },
+    {
+      "rid": "rdb19_08_idx3281",
+      "side": "B",
+      "k": 22,
+      "n_frames": 37,
+      "orca": {
+        "rc": 0,
+        "wall_s": 641.987,
+        "terminated_normally": true,
+        "opt_converged": true,
+        "timed_out": false,
+        "opt_cycles": 60,
+        "grad_calls": 60,
+        "e_opt_eh": -347.347939536972
+      },
+      "fidelity": {
+        "graph_eq": true,
+        "stereo_inv": false,
+        "rmsd_so3_all": 0.428,
+        "rmsd_o3_all": 0.428,
+        "rmsd_so3_heavy": 0.31375,
+        "max_dihedral_deg": 53.21,
+        "n_dihedrals": 1,
+        "dE_kcal": 0.015,
+        "level1_graph": true,
+        "level2_stereo": true,
+        "level3_conf": false,
+        "level4_min": false,
+        "err_class": "conformer_switch"
+      }
+    },
+    {
+      "rid": "rdb19_43_idx270",
+      "side": "F",
+      "k": 18,
+      "n_frames": 25,
+      "orca": {
+        "rc": 0,
+        "wall_s": 232.03,
+        "terminated_normally": true,
+        "opt_converged": true,
+        "timed_out": false,
+        "opt_cycles": 23,
+        "grad_calls": 23,
+        "e_opt_eh": -308.113837629003
+      },
+      "fidelity": {
+        "graph_eq": true,
+        "stereo_inv": false,
+        "rmsd_so3_all": 0.00155,
+        "rmsd_o3_all": 0.00155,
+        "rmsd_so3_heavy": 0.00042,
+        "max_dihedral_deg": 0.0,
+        "n_dihedrals": 0,
+        "dE_kcal": -0.0003,
+        "level1_graph": true,
+        "level2_stereo": true,
+        "level3_conf": true,
+        "level4_min": true,
+        "err_class": "exact_match"
+      }
+    },
+    {
+      "rid": "rdb19_45_idx5515",
+      "side": "B",
+      "k": 12,
+      "n_frames": 20,
+      "orca": {
+        "rc": 0,
+        "wall_s": 548.069,
+        "terminated_normally": true,
+        "opt_converged": true,
+        "timed_out": false,
+        "opt_cycles": 13,
+        "grad_calls": 13,
+        "e_opt_eh": -652.686945779398
+      },
+      "fidelity": {
+        "graph_eq": true,
+        "stereo_inv": false,
+        "rmsd_so3_all": 0.01255,
+        "rmsd_o3_all": 0.01255,
+        "rmsd_so3_heavy": 0.00927,
+        "max_dihedral_deg": 0.9,
+        "n_dihedrals": 20,
+        "dE_kcal": -0.005,
+        "level1_graph": true,
+        "level2_stereo": true,
+        "level3_conf": true,
+        "level4_min": true,
+        "err_class": "exact_match"
+      }
+    },
+    {
+      "rid": "rxnqm_04_RXN_0000166108",
+      "side": "F",
+      "k": 25,
+      "n_frames": 84,
+      "orca": {
+        "rc": 0,
+        "wall_s": 67.208,
+        "terminated_normally": true,
+        "opt_converged": true,
+        "timed_out": false,
+        "opt_cycles": 10,
+        "grad_calls": 10,
+        "e_opt_eh": -397.67256475747
+      },
+      "fidelity": {
+        "graph_eq": true,
+        "stereo_inv": false,
+        "rmsd_so3_all": 0.00286,
+        "rmsd_o3_all": 0.00286,
+        "rmsd_so3_heavy": 0.00266,
+        "max_dihedral_deg": 0.35,
+        "n_dihedrals": 10,
+        "dE_kcal": -0.0049,
+        "level1_graph": true,
+        "level2_stereo": true,
+        "level3_conf": true,
+        "level4_min": true,
+        "err_class": "exact_match"
+      }
+    },
+    {
+      "rid": "rxnqm_32_RXN_0000094729",
+      "side": "B",
+      "k": 25,
+      "n_frames": 100,
+      "orca": {
+        "rc": 0,
+        "wall_s": 426.007,
+        "terminated_normally": true,
+        "opt_converged": true,
+        "timed_out": false,
+        "opt_cycles": 38,
+        "grad_calls": 38,
+        "e_opt_eh": -536.880573980446
+      },
+      "fidelity": {
+        "graph_eq": true,
+        "stereo_inv": false,
+        "rmsd_so3_all": 0.00366,
+        "rmsd_o3_all": 0.00366,
+        "rmsd_so3_heavy": 0.00107,
+        "max_dihedral_deg": 0.18,
+        "n_dihedrals": 4,
+        "dE_kcal": 0.0053,
+        "level1_graph": true,
+        "level2_stereo": true,
+        "level3_conf": true,
+        "level4_min": true,
+        "err_class": "exact_match"
+      }
+    },
+    {
+      "rid": "rxnqm_48_RXN_0000161643",
+      "side": "F",
+      "k": 25,
+      "n_frames": 70,
+      "orca": {
+        "rc": 0,
+        "wall_s": 146.567,
+        "terminated_normally": true,
+        "opt_converged": true,
+        "timed_out": false,
+        "opt_cycles": 13,
+        "grad_calls": 13,
+        "e_opt_eh": -1544.105840028458
+      },
+      "fidelity": {
+        "graph_eq": true,
+        "stereo_inv": false,
+        "rmsd_so3_all": 0.00109,
+        "rmsd_o3_all": 0.00109,
+        "rmsd_so3_heavy": 0.00076,
+        "max_dihedral_deg": 0.08,
+        "n_dihedrals": 16,
+        "dE_kcal": 0.0036,
+        "level1_graph": true,
+        "level2_stereo": true,
+        "level3_conf": true,
+        "level4_min": true,
+        "err_class": "exact_match"
+      }
+    },
+    {
+      "rid": "t1x_013_rxn6219",
+      "side": "F",
+      "k": 25,
+      "n_frames": 98,
+      "orca": {
+        "rc": 0,
+        "wall_s": 92.343,
+        "terminated_normally": true,
+        "opt_converged": true,
+        "timed_out": false,
+        "opt_cycles": 18,
+        "grad_calls": 18,
+        "e_opt_eh": -354.203999875339
+      },
+      "fidelity": {
+        "graph_eq": true,
+        "stereo_inv": false,
+        "rmsd_so3_all": 0.00055,
+        "rmsd_o3_all": 0.00055,
+        "rmsd_so3_heavy": 0.00054,
+        "max_dihedral_deg": 2.42,
+        "n_dihedrals": 6,
+        "dE_kcal": 0.0009,
+        "level1_graph": true,
+        "level2_stereo": true,
+        "level3_conf": true,
+        "level4_min": true,
+        "err_class": "exact_match"
+      }
+    },
+    {
+      "rid": "t1x_029_rxn3685",
+      "side": "F",
+      "k": 25,
+      "n_frames": 44,
+      "orca": {
+        "rc": 0,
+        "wall_s": 161.034,
+        "terminated_normally": true,
+        "opt_converged": true,
+        "timed_out": false,
+        "opt_cycles": 34,
+        "grad_calls": 34,
+        "e_opt_eh": -284.345951177873
+      },
+      "fidelity": {
+        "graph_eq": true,
+        "stereo_inv": false,
+        "rmsd_so3_all": 0.3963,
+        "rmsd_o3_all": 0.3963,
+        "rmsd_so3_heavy": 0.04835,
+        "max_dihedral_deg": 7.04,
+        "n_dihedrals": 2,
+        "dE_kcal": -0.5494,
+        "level1_graph": true,
+        "level2_stereo": true,
+        "level3_conf": false,
+        "level4_min": false,
+        "err_class": "conformer_switch"
+      }
+    },
+    {
+      "rid": "t1x_029_rxn3685",
+      "side": "F",
+      "k": 38,
+      "n_frames": 44,
+      "orca": {
+        "rc": 0,
+        "wall_s": 131.341,
+        "terminated_normally": true,
+        "opt_converged": true,
+        "timed_out": false,
+        "opt_cycles": 28,
+        "grad_calls": 28,
+        "e_opt_eh": -284.345076557649
+      },
+      "fidelity": {
+        "graph_eq": true,
+        "stereo_inv": false,
+        "rmsd_so3_all": 0.00035,
+        "rmsd_o3_all": 0.00035,
+        "rmsd_so3_heavy": 0.00026,
+        "max_dihedral_deg": 0.05,
+        "n_dihedrals": 2,
+        "dE_kcal": -0.0006,
+        "level1_graph": true,
+        "level2_stereo": true,
+        "level3_conf": true,
+        "level4_min": true,
+        "err_class": "exact_match"
+      }
+    },
+    {
+      "rid": "t1x_036_rxn5526",
+      "side": "F",
+      "k": 25,
+      "n_frames": 97,
+      "orca": {
+        "rc": 0,
+        "wall_s": 85.186,
+        "terminated_normally": true,
+        "opt_converged": true,
+        "timed_out": false,
+        "opt_cycles": 15,
+        "grad_calls": 15,
+        "e_opt_eh": -318.224239752475
+      },
+      "fidelity": {
+        "graph_eq": true,
+        "stereo_inv": false,
+        "rmsd_so3_all": 0.00027,
+        "rmsd_o3_all": 0.00027,
+        "rmsd_so3_heavy": 0.00027,
+        "max_dihedral_deg": 0.13,
+        "n_dihedrals": 9,
+        "dE_kcal": -0.001,
+        "level1_graph": true,
+        "level2_stereo": true,
+        "level3_conf": true,
+        "level4_min": true,
+        "err_class": "exact_match"
+      }
+    },
+    {
+      "rid": "t1x_047_rxn3831",
+      "side": "B",
+      "k": 25,
+      "n_frames": 74,
+      "orca": {
+        "rc": 0,
+        "wall_s": 82.576,
+        "terminated_normally": true,
+        "opt_converged": true,
+        "timed_out": false,
+        "opt_cycles": 16,
+        "grad_calls": 16,
+        "e_opt_eh": -285.268249290057
+      },
+      "fidelity": {
+        "graph_eq": true,
+        "stereo_inv": false,
+        "rmsd_so3_all": 0.00082,
+        "rmsd_o3_all": 0.00082,
+        "rmsd_so3_heavy": 0.0004,
+        "max_dihedral_deg": 1.98,
+        "n_dihedrals": 5,
+        "dE_kcal": 0.0011,
+        "level1_graph": true,
+        "level2_stereo": true,
+        "level3_conf": true,
+        "level4_min": true,
+        "err_class": "exact_match"
+      }
+    },
+    {
+      "rid": "t1x_076_rxn8674",
+      "side": "B",
+      "k": 32,
+      "n_frames": 36,
+      "orca": {
+        "rc": 0,
+        "wall_s": 169.975,
+        "terminated_normally": true,
+        "opt_converged": true,
+        "timed_out": false,
+        "opt_cycles": 24,
+        "grad_calls": 24,
+        "e_opt_eh": -341.727939737954
+      },
+      "fidelity": {
+        "graph_eq": true,
+        "stereo_inv": false,
+        "rmsd_so3_all": 0.00073,
+        "rmsd_o3_all": 0.00073,
+        "rmsd_so3_heavy": 0.00012,
+        "max_dihedral_deg": 0.02,
+        "n_dihedrals": 18,
+        "dE_kcal": -0.0014,
+        "level1_graph": true,
+        "level2_stereo": true,
+        "level3_conf": true,
+        "level4_min": true,
+        "err_class": "exact_match"
+      }
+    }
+  ],
+  "hess_t1x076_k28": {
+    "rid": "t1x_076_rxn8674",
+    "side": "B",
+    "k": 28,
+    "wall_s": 26.6,
+    "freq_min_perp": -108.31,
+    "n_imag_perp": 1,
+    "spec_w": 0.53,
+    "freq_tangent_cm1": 254.26,
+    "level3_opt_class": "exact_match"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "branch_id": "rxnqm_37_RXN_0000145868_F",
+  "rid": "rxnqm_37_RXN_0000145868",
+  "side": "F",
+  "dom": "ReactionQM",
+  "k": 29,
+  "source_xyz": "cutk_opt_170/cut30/rxnqm_37_RXN_0000145868/cut30_f_opt.xyz",
+  "level_of_theory": "B3LYP D3BJ TZVP RIJCOSX def2/J TightSCF Freq",
+  "ok": true,
+  "e_eh": -1372.156765396418,
+  "n_imag": 1,
+  "imag_freqs_cm1": [
+    -5.53
+  ],
+  "lowest_5_cm1": [
+    -5.53,
+    23.98,
+    44.38,
+    50.43,
+    61.06
+  ]
+}

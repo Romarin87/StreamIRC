@@ -1,0 +1,6 @@
+domain,n_initial_candidates,n_dev_pilot,n_native_complete,n_prep_or_native_excluded,n_paired_complete,n_paired_tech_failed,n_dual_converged_100,n_one_side_capped_100,n_both_sides_capped_100,n_pos_O3_025,n_pos_TaskA_SO3_025,n_pos_TaskB_heavy_025,n_pos_TaskC_graph,n_so3_event_equivalent,n_so3_live_rerun_queue
+T1x,100,5,84,16,84,0,62,18,4,53,52,60,71,69,15
+ReactionQM,50,5,40,10,40,0,26,12,2,21,21,24,30,38,2
+MOBH35,27,5,24,3,24,0,20,4,0,9,5,6,14,17,7
+RDB19-Rad,50,5,22,28,22,0,22,0,0,13,12,15,19,21,1
+TOTAL,227,20,170,57,170,0,130,34,6,96,90,105,134,145,25
